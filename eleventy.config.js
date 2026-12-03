@@ -253,12 +253,31 @@ export default function (eleventyConfig) {
     }
   });
 
-  // Dates in front matter are read as midnight UTC, so format them in UTC too,
-  // or a date can show as the day before.
-  eleventyConfig.addFilter("isoDate", (date) => date.toISOString().slice(0, 10));
-  eleventyConfig.addFilter("readableDate", (date) =>
-    date.toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" }),
-  );
+  // The articles in the order of their headings on the /articles/ page,
+  // content/articles/index.md: each "## [Title](/articles/name/)" there puts
+  // that article next in the eyesunstrung Articles panel and the Articles
+  // dropdown. Joel orders the articles by moving their sections on that page,
+  // so an article can go before ones already published. Articles have no
+  // date. An article with no heading there stops the build; a heading linking
+  // to an article that does not exist is caught by the link check.
+  eleventyConfig.addCollection("articlesInOrder", (collectionApi) => {
+    const indexFile = "content/articles/index.md";
+    const order = Array.from(
+      fs.readFileSync(indexFile, "utf8").matchAll(/^##\s+\[[^\]]*\]\((\/articles\/[^)\s#]+)\)/gm),
+      (match) => (match[1].endsWith("/") ? match[1] : match[1] + "/"),
+    );
+    const articles = collectionApi.getFilteredByTag("articles");
+    const unlisted = articles.filter((article) => !order.includes(article.url));
+    if (unlisted.length) {
+      throw new Error(
+        `${unlisted.map((article) => article.inputPath).join(", ")}: not listed in ${indexFile}. ` +
+          "Each article needs its heading there, which also sets its place in the article lists. " +
+          "See docs/article-format.md.",
+      );
+    }
+    const byUrl = new Map(articles.map((article) => [article.url, article]));
+    return order.filter((url) => byUrl.has(url)).map((url) => byUrl.get(url));
+  });
 
   eleventyConfig.addGlobalData("layout", "base.njk");
   // The site's address, for the few places that need a full one: canonical

@@ -312,7 +312,7 @@ readers can tell the regions apart. Reading order is unchanged: panels, main, fo
 |---|---|---|
 | `/` | `content/index.md` | Single column |
 | `/about/` | `content/about.md` | Single column |
-| `/articles/` | `content/articles/index.md` | Contents panel only (`contentsPanel: true`): an `h2` per article, oldest first as Joel writes them, linking to it, with his Prompter's Notes |
+| `/articles/` | `content/articles/index.md` | Contents panel only (`contentsPanel: true`): an `h2` per article, in the order Joel sets, linking to it, with his Prompter's Notes. That order is the order of the article lists (`articlesInOrder` in `eleventy.config.js`) |
 | `/articles/<name>/` | `content/articles/<name>.md` | Contents and eyesunstrung Articles panels |
 | `/unstrung/` | `content/unstrung/index.njk`: three links, then unstrung's introduction, from the release | Single column |
 | `/unstrung/docs/` | `content/unstrung/docs/index.njk`: the About document, from the release | Contents and unstrung Documentation panels |
@@ -428,7 +428,10 @@ That needs the live site and a sighted person.
 
 The build stops, naming the file, on:
 
-- an article missing `title`, `description` or `date` (`content/articles/articles.11tydata.js`);
+- an article missing `title` or `description` (`content/articles/articles.11tydata.js`). Articles
+  have had no `date` since 2026-12-03;
+- an article with no section on the `/articles/` page, which sets its place in the article lists
+  (`articlesInOrder` in `eleventy.config.js`);
 - any of this site's own pages with more than one `h1`, a skipped heading level, or a link to a
   heading on the page that does not exist. Until 2026-11-14 only articles were checked;
 - any link within the site, on any page, to a page, file or heading id that does not exist, and

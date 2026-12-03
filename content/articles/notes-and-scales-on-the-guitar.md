@@ -1,7 +1,6 @@
 ---
 title: "Notes and Scales on the Guitar"
 description: "An introduction to the twelve notes of Western music, the notes of the open strings, how to find any note along a string, and the major and minor scales."
-date: 2026-11-19
 ---
 
 This article introduces the notes used in Western music and shows how to find them on a guitar.

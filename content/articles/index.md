@@ -37,3 +37,11 @@ It might be useful for terminology though, even if you have some experience.
 Prompter's Note: YACC (Yet Another Claude Collaboration, shout-out to old compiler people).
 This article is a very basic introduction to the natural notes and accidentals in the chromatic scale.
 It also introduces the major and minor scales and explores the fretboard.
+
+## [Introducing Chords](/articles/introducing-chords/)
+
+Prompter's Note: That's right, YACC.
+Now that we've covered notes and scales, chords tend to be the best way to get started playing guitar.
+This article introduces the most common open chords, played near the headstock with some strings left open.
+Read the sections on what a chord is and the distance between notes, then treat the sections on each chord and on moving between chords as reference material.
+When you want to work on a specific chord, or a change between two chords, read the relevant sections.

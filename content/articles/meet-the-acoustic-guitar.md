@@ -1,7 +1,6 @@
 ---
 title: "Meet the Acoustic Guitar"
 description: "A plain description of an acoustic guitar for blind beginners, from the body to the headstock, with a simple way to explore one by touch."
-date: 2026-11-18
 ---
 
 This article describes the guitar one piece at a time, starting at the body and working up to the tuning knobs.

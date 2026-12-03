@@ -4,8 +4,8 @@ How articles for eyesunstrung.vip are written, and what the build checks. Writte
 
 Articles are Markdown files in `content/articles/`. The file name becomes the address:
 `content/articles/physics-math-and-music.md` is published at `/articles/physics-math-and-music/`.
-Every file there is listed, oldest first by `date`, in the eyesunstrung Articles panel beside each article and
-in the Articles dropdown of the Main navigation bar.
+Every file there is listed in the eyesunstrung Articles panel beside each article and in the
+Articles dropdown of the Main navigation bar, in the order of its section on the `/articles/` page.
 
 ## The /articles/ page and Prompter's Notes
 
@@ -15,15 +15,22 @@ item, "All articles", links to it.
 
 It lives in the articles folder but is not an article. Its front matter has
 `eleventyExcludeFromCollections: true`, which keeps it out of the article lists, leaves off the
-article date and the eyesunstrung Articles panel, and means only `title` is required. Its
+eyesunstrung Articles panel, and means only `title` is required. Its
 `contentsPanel: true` gives it the Page Contents panel. When a new article is
-added, its section here is added by hand:
+added, its section here is added by hand, at the place in the order where Joel wants it:
 
 ```
 ## [Article title](/articles/file-name/)
 
-Prompter's Notes: ...
+Prompter's Note: ...
 ```
+
+The order of these sections is the order of the article lists. The `articlesInOrder` collection
+in `eleventy.config.js` reads each `## [Title](/articles/name/)` line here, in order, and both
+lists loop over it. Moving a section moves the article. Decided 2026-12-03: Joel wanted to place
+new articles before ones already published, to introduce a concept, which a publication date
+prevented. Articles had a `date` in their front matter, shown on the page as "Published" and
+date, and the lists were sorted by it; the date, the line and the sorting were removed together.
 
 Each article page also gets a contents panel: a navigation landmark titled "Page Contents",
 whose first link is the article's title, followed by its `##` headings with their `###` and `####`
@@ -78,9 +85,10 @@ a contents panel from the headings.
   use ordinary `-` lists.
 - **Prompter's Note.** Joel writes these on the `/articles/` page, not in the articles; see
   "The /articles/ page and Prompter's Notes".
-- **Dates and order.** The articles list is sorted by `date`. Articles with the same date are
-  sorted by file name, which is why `introduction.md` comes before `physics-math-and-music.md`
-  when both are dated 2026-09-26.
+- **Order, and no dates.** The article lists follow the sections of `content/articles/index.md`,
+  so the reading order is Joel's to set. Until 2026-12-03 they were sorted by `date`, which put a
+  new article after every one already published. The articles are reference material, not news,
+  so a date added nothing.
 
 ## What the build checks
 
@@ -89,8 +97,13 @@ naming the file and what is wrong, and pointing here.
 
 Front matter, checked in `content/articles/articles.11tydata.js`:
 
-- `title`, `description` and `date` are all present. Without a `date`, Eleventy falls back to the
-  file's creation time, which changes when the repository is cloned, and the list order with it.
+- `title` and `description` are both present.
+
+The article's place, checked in `eleventy.config.js` when the article lists are made:
+
+- Every article has its section on the `/articles/` page. An article without one has no place in
+  the order, so the build stops and names it. A section linking to an article that does not
+  exist is caught by the link check.
 
 The built page, checked in `eleventy.config.js` after the build, once heading ids exist. Since
 2026-11-14 the same three checks run on every page of the site, not only articles;

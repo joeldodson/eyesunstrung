@@ -16,7 +16,7 @@ These instructions are what to follow; that file is the reasoning behind them.
 - Drafts live in `articlesWorkspace/` at the repository root, which is gitignored.
 - When Joel says an article is finished, copy it into `content/articles/` under the same file name.
 - Keep the copy in `articlesWorkspace/` as well. The finished articles there are the reference for Joel's style.
-- When an article is published, it also needs its section on the `/articles/` page, `content/articles/index.md`: an `h2` linking to the article, then Joel's Prompter's Note. Joel writes the note. See "Prompter's Notes" later in this file.
+- When an article is published, it also needs its section on the `/articles/` page, `content/articles/index.md`: an `h2` linking to the article, then Joel's Prompter's Note. Joel writes the note. The order of those sections is the order of the article lists, and the build stops on an article without one. See "Prompter's Notes" later in this file.
 - Write Markdown only. Do not write HTML versions of articles.
 - `npm run build` builds the site and runs the build checks. Run it after copying an article into `content/articles/`, and report any failure.
 - Commit only when Joel says to. Push only when Joel says to: pushing `main` publishes the site.
@@ -45,13 +45,12 @@ The file starts with front matter, with nothing before it, in exactly this form:
 ---
 title: "The article title"
 description: "One or two sentences summarizing the article, used in the article list and by search engines."
-date: YYYY-MM-DD
 ---
 ```
 
 - Title and description are always in double quotes.
-- Use the date Joel gives. Otherwise use today's date.
-- The build stops if `title`, `description` or `date` is missing.
+- No `date`. Articles are not dated, so that one can be placed before articles already published. Their order comes from `content/articles/index.md`. Removed 2026-12-03 at Joel's request.
+- The build stops if `title` or `description` is missing.
 
 ## Structure
 
@@ -174,8 +173,10 @@ Joel's global Claude Code instructions cover this, and apply in every session. I
 ## Prompter's Notes
 
 The `/articles/` page, `content/articles/index.md`, is Joel's.
-It has an `h2` for each article, oldest first, linking to it, followed by Joel's Prompter's Note on that article: a short note, like an editor's note, giving context and a brief summary.
-When an article is published, its section is added by hand in this form:
+It has an `h2` for each article, linking to it, followed by Joel's Prompter's Note on that article: a short note, like an editor's note, giving context and a brief summary.
+The articles are in the order Joel wants them read, and the eyesunstrung Articles panel and the Articles dropdown list them in the same order.
+To move an article, move its section.
+When an article is published, its section is added by hand, where Joel wants it in the order, in this form:
 
 ```
 ## [Article title](/articles/file-name/)

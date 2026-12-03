@@ -351,11 +351,6 @@ main ul.page-links {
   font-weight: 600;
 }
 
-.article-date {
-  margin-block: -1rem 1.5rem;
-  color: var(--text-muted);
-}
-
 /* The quotation opening the home page: as wide as its text, centred, with the
    attribution aligned to its right edge. */
 .epigraph {

@@ -27,7 +27,7 @@
             <summary>Articles</summary>
             <ul role="list">
               <li><a href="/articles/" tabindex="0" title="All articles"{% if page.url == "/articles/" %} aria-current="page"{% endif %}>All articles</a></li>
-              {%- for article in collections.articles %}
+              {%- for article in collections.articlesInOrder %}
               <li><a href="{{ article.url }}" tabindex="0" title="{{ article.data.title }}"{% if page.url == article.url %} aria-current="page"{% endif %}>{{ article.data.title }}</a></li>
               {%- endfor %}
             </ul>

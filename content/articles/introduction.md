@@ -1,7 +1,6 @@
 ---
 title: "Introduction to eyesunstrung"
 description: "Explains what eyesunstrung is."
-date: "2026-09-26"
 ---
 
 This might be the only article written by me, Joel, the prompter of this project.

@@ -1,7 +1,6 @@
 ---
 title: "Physics, Math, and Music"
 description: "How sound waves, simple arithmetic and the harmonic series explain pitch, timbre, consonance, and the twelve-note scale."
-date: 2026-09-26
 ---
 
 Why does a guitar string sound like a guitar string? Why do two notes played together sometimes sound sweet and sometimes sound like an argument? Why are there twelve notes in Western music, why do we call seven of them a scale, and why does one arrangement of those seven sound happy and another sound sad?

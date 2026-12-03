@@ -63,7 +63,7 @@
             {#- The /articles/ page, with the Prompter's Notes. The panel is
                 only on article pages, so this is never the current page. #}
             <li><a href="/articles/" title="All Articles">All Articles</a></li>
-            {%- for article in collections.articles %}
+            {%- for article in collections.articlesInOrder %}
             <li><a href="{{ article.url }}" title="{{ article.data.title }}"{% if page.url == article.url %} aria-current="page"{% endif %}>{{ article.data.title }}</a></li>
             {%- endfor %}
           </ul>
@@ -94,9 +94,6 @@
             Safari scrolls to the heading but leaves focus where it was, so the
             next Tab starts again from the top of the page. #}
         <h1 id="page-title" tabindex="-1">{{ title }}</h1>
-        {%- if isArticle %}
-        <p class="article-date">Published <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
-        {%- endif %}
         {{ content | safe }}
       </main>
 
