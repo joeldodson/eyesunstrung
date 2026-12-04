@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Introducing Chords | eyesunstrung</title>
+    <meta name="description" content="What a chord is, how thirds and fifths make a chord major or minor, eight open chords in standard tuning, and how to move between them with anchor fingers.">
+    <meta property="og:site_name" content="eyesunstrung">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Introducing Chords">
+    <meta property="og:description" content="What a chord is, how thirds and fifths make a chord major or minor, eight open chords in standard tuning, and how to move between them with anchor fingers.">
+    <meta property="og:url" content="https://eyesunstrung.vip/articles/introducing-chords/">
+    <meta property="og:image" content="https://eyesunstrung.vip/assets/images/social-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="An unstrung archtop guitar lying on a table, a pair of sunglasses under its neck, and the name eyesunstrung.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/header.css">
+    <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="/assets/js/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#page-title" tabindex="0">Skip to main content</a>
+
+    <header class="site-header">
+      <a class="banner" href="/" tabindex="0"><img src="/assets/images/banner.svg" alt="eyesunstrung banner: unstrung guitar sitting on its side on a table, sunglasses below the neck." width="1200" height="240"></a>
+    </header>
+
+
+    <nav class="main-menu">
+      <ul role="list" aria-label="Main menu bar">
+        <li><a href="/" tabindex="0">Home</a></li>
+        <li>
+          <details class="submenu">
+            <summary>Articles</summary>
+            <ul role="list">
+              <li><a href="/articles/" tabindex="0" title="All articles">All articles</a></li>
+              <li><a href="/articles/introduction/" tabindex="0" title="Introduction to eyesunstrung">Introduction to eyesunstrung</a></li>
+              <li><a href="/articles/physics-math-and-music/" tabindex="0" title="Physics, Math, and Music">Physics, Math, and Music</a></li>
+              <li><a href="/articles/meet-the-acoustic-guitar/" tabindex="0" title="Meet the Acoustic Guitar">Meet the Acoustic Guitar</a></li>
+              <li><a href="/articles/posture-and-technique/" tabindex="0" title="Posture and Technique">Posture and Technique</a></li>
+              <li><a href="/articles/notes-and-scales-on-the-guitar/" tabindex="0" title="Notes and Scales on the Guitar">Notes and Scales on the Guitar</a></li>
+              <li><a href="/articles/introducing-chords/" tabindex="0" title="Introducing Chords" aria-current="page">Introducing Chords</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="submenu">
+            <summary>unstrung</summary>
+            <ul role="list">
+              <li><a href="/unstrung/" tabindex="0" title="Overview">Overview</a></li>
+              <li><a href="/unstrung/app/" tabindex="0" title="The app">The app</a></li>
+              <li><a href="/unstrung/docs/" tabindex="0" title="Documentation">Documentation</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="/about/" tabindex="0" aria-label="About eyesunstrung">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="panel-layout">
+      <div class="side-panels">
+        <nav class="panel contents-panel">
+          <p class="panel-title">Page Contents</p>
+          <ul role="list"><li><a href="#page-title" title="Introducing Chords">Introducing Chords</a></li><li><a href="#what-a-chord-is" title="1: What a Chord Is">1: What a Chord Is</a></li><li><a href="#the-distance-between-notes" title="2: The Distance Between Notes">2: The Distance Between Notes</a><ul role="list"><li><a href="#intervals" title="2.1: Intervals">2.1: Intervals</a></li><li><a href="#the-perfect-fifth" title="2.2: The Perfect Fifth">2.2: The Perfect Fifth</a></li><li><a href="#major-and-minor-thirds" title="2.3: Major and Minor Thirds">2.3: Major and Minor Thirds</a></li><li><a href="#building-a-chord" title="2.4: Building a Chord">2.4: Building a Chord</a></li><li><a href="#hearing-the-difference-on-one-string" title="2.5: Hearing the Difference on One String">2.5: Hearing the Difference on One String</a></li><li><a href="#naming-chords" title="2.6: Naming Chords">2.6: Naming Chords</a></li></ul></li><li><a href="#eight-open-chords" title="3: Eight Open Chords">3: Eight Open Chords</a><ul role="list"><li><a href="#reading-the-chord-descriptions" title="3.1: Reading the Chord Descriptions">3.1: Reading the Chord Descriptions</a></li><li><a href="#checking-a-chord-string-by-string" title="3.2: Checking a Chord String by String">3.2: Checking a Chord String by String</a></li><li><a href="#g-major" title="3.3: G Major">3.3: G Major</a></li><li><a href="#c-major" title="3.4: C Major">3.4: C Major</a></li><li><a href="#d-major" title="3.5: D Major">3.5: D Major</a></li><li><a href="#a-major" title="3.6: A Major">3.6: A Major</a></li><li><a href="#e-major" title="3.7: E Major">3.7: E Major</a></li><li><a href="#e-minor" title="3.8: E Minor">3.8: E Minor</a></li><li><a href="#a-minor" title="3.9: A Minor">3.9: A Minor</a></li><li><a href="#d-minor" title="3.10: D Minor">3.10: D Minor</a></li><li><a href="#f-major-on-four-strings" title="3.11: F Major on Four Strings">3.11: F Major on Four Strings</a></li><li><a href="#major-and-minor-pairs" title="3.12: Major and Minor Pairs">3.12: Major and Minor Pairs</a></li></ul></li><li><a href="#moving-between-chords" title="4: Moving Between Chords">4: Moving Between Chords</a><ul role="list"><li><a href="#fingering-and-voicing" title="4.1: Fingering and Voicing">4.1: Fingering and Voicing</a></li><li><a href="#anchor-fingers" title="4.2: Anchor Fingers">4.2: Anchor Fingers</a></li><li><a href="#guide-fingers" title="4.3: Guide Fingers">4.3: Guide Fingers</a></li><li><a href="#two-ways-to-play-g" title="4.4: Two Ways to Play G">4.4: Two Ways to Play G</a></li><li><a href="#two-ways-to-play-a" title="4.5: Two Ways to Play A">4.5: Two Ways to Play A</a></li><li><a href="#moving-a-shape" title="4.6: Moving a Shape">4.6: Moving a Shape</a></li><li><a href="#chords-that-often-go-together" title="4.7: Chords That Often Go Together">4.7: Chords That Often Go Together</a></li><li><a href="#practicing-a-change" title="4.8: Practicing a Change">4.8: Practicing a Change</a></li></ul></li><li><a href="#glossary" title="5: Glossary">5: Glossary</a></li></ul>
+        </nav>
+        <nav class="panel">
+          <p class="panel-title">eyesunstrung Articles</p>
+          <ul role="list">
+            <li><a href="/articles/" title="All Articles">All Articles</a></li>
+            <li><a href="/articles/introduction/" title="Introduction to eyesunstrung">Introduction to eyesunstrung</a></li>
+            <li><a href="/articles/physics-math-and-music/" title="Physics, Math, and Music">Physics, Math, and Music</a></li>
+            <li><a href="/articles/meet-the-acoustic-guitar/" title="Meet the Acoustic Guitar">Meet the Acoustic Guitar</a></li>
+            <li><a href="/articles/posture-and-technique/" title="Posture and Technique">Posture and Technique</a></li>
+            <li><a href="/articles/notes-and-scales-on-the-guitar/" title="Notes and Scales on the Guitar">Notes and Scales on the Guitar</a></li>
+            <li><a href="/articles/introducing-chords/" title="Introducing Chords" aria-current="page">Introducing Chords</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="page-column">
+
+      <main id="main-content">
+        <h1 id="page-title" tabindex="-1">Introducing Chords</h1>
+        <p>This article introduces chords on the guitar.
+It explains what a chord is, how the distances between notes make a chord major or minor, and how to play eight common chords near the headstock in standard tuning.
+It also gives a simpler version of F major, played on four strings.
+It ends with ways to move from one chord to the next with as little effort as possible.</p>
+<p>It assumes you know the parts of the guitar and how the strings and frets are numbered, as described in <a href="/articles/meet-the-acoustic-guitar/">Meet the Acoustic Guitar</a>.
+It also assumes you know the note names, half steps and whole steps, and the major and minor scales, as described in <a href="/articles/notes-and-scales-on-the-guitar/">Notes and Scales on the Guitar</a>.
+It helps to have read <a href="/articles/posture-and-technique/">Posture and Technique</a> too, especially its section on the fretting hand.
+It doesn't assume you've played a chord before.</p>
+<h2 id="what-a-chord-is">What a Chord Is</h2>
+<p>A chord is three or more different notes played at the same time.
+Your ear takes them in as one sound with its own character, rather than as separate notes.</p>
+<p>If you read braille, you already know the idea.
+A braille letter is a pattern of up to six dots in a cell, and your finger reads the pattern as a whole, not dot by dot.
+On a braille writer, such as the Perkins Brailler, you press the keys for all the dots of a letter at the same moment.
+Pressing several keys at once like that is called chording.
+Braille keyboards on phones and notetakers use the same word for commands made by pressing keys together.</p>
+<p>A guitar chord works the same way.
+Several fingers press the strings at once, you strum, and several notes sound together as one.</p>
+<p>To strum is to sweep a pick, or the fingers or thumb of your strumming hand, across several strings in one motion.
+Most chords are strummed, though the notes of a chord can also be plucked one at a time.
+Posture and Technique describes <a href="/articles/posture-and-technique/#strumming-with-a-pick">how to strum with a pick</a> and <a href="/articles/posture-and-technique/#strumming-with-your-hand">how to strum with your hand</a>.</p>
+<p>A chord strummed on six strings doesn't have six different notes.
+The chords in this article have three, and some of them are repeated in different octaves on different strings.
+The G major chord later in this article sounds six notes, but they're only three note names: G, B, and D.</p>
+<h2 id="the-distance-between-notes">The Distance Between Notes</h2>
+<p>What a chord sounds like depends on the distances between its notes.</p>
+<h3 id="intervals">Intervals</h3>
+<p>The distance between two notes is called an interval.
+<a href="/articles/notes-and-scales-on-the-guitar/">Notes and Scales on the Guitar</a> measured distances in half steps, one fret each.
+Intervals also have names, and the names come from counting letters in the musical alphabet.</p>
+<p>Count from the lower note to the higher one, including both.
+From A to C, the letters are A, B, C, so the interval is a third.
+From A to E, they are A, B, C, D, E, so the interval is a fifth.</p>
+<p>A letter count alone doesn't fix the distance, because some neighboring letters are a whole step apart and some only a half step.
+So an interval's name also has a quality, a word such as major, minor, or perfect, that fixes its size in half steps.
+Three intervals matter for the chords in this article.</p>
+<ul role="list">
+<li>Major third - four half steps, such as A up to C sharp.</li>
+<li>Minor third - three half steps, such as A up to C.</li>
+<li>Perfect fifth - seven half steps, such as A up to E.</li>
+</ul>
+<h3 id="the-perfect-fifth">The Perfect Fifth</h3>
+<p>After the octave, the perfect fifth is the most stable-sounding interval.
+Two notes a fifth apart blend so well that together they can sound like one fuller note.
+Physics, Math, and Music explains <a href="/articles/physics-math-and-music/#consonance-and-dissonance">why some intervals blend and others clash</a>.</p>
+<p>On one string, a perfect fifth is seven frets.
+On the fifth string, the open string is A and fret 7 is E, a perfect fifth higher.</p>
+<p>The fifth is the same in the major and minor scales, at fret 7 in both, as Notes and Scales on the Guitar showed.
+It's the same in major and minor chords too.
+The fifth gives a chord its stability.</p>
+<h3 id="major-and-minor-thirds">Major and Minor Thirds</h3>
+<p>The third is the interval that changes.
+A major third is four half steps, four frets along a string.
+A minor third is three half steps, three frets.
+That single fret is the difference between a major chord and a minor chord.</p>
+<p>The third note of the major scale is four frets above the root, and the third note of the minor scale is three frets above it.
+That's where the major and minor scales get their names, and the chords take their names from the same note.</p>
+<h3 id="building-a-chord">Building a Chord</h3>
+<p>The chords in this article are triads.
+A triad has three notes: a root, the note a third above it, and the note a fifth above it.
+The root is the note the chord is named after, as a scale is named after its root.</p>
+<ul role="list">
+<li>A major chord is a root, the note a major third above it, and the note a perfect fifth above it.</li>
+<li>A minor chord is a root, the note a minor third above it, and the note a perfect fifth above it.</li>
+</ul>
+<p>So A major is A, C sharp, and E.
+A minor is A, C, and E.
+The two chords share their root and their fifth.
+Only the third differs, and in minor it's one half step lower.</p>
+<p>There's another way to see the same thing.
+The three notes of a triad are two thirds stacked one on the other.
+In a major chord, the major third is on the bottom and a minor third is on top: A up to C sharp is four half steps, and C sharp up to E is three.
+In a minor chord, the order is reversed: A up to C is three half steps, and C up to E is four.
+Both add up to seven half steps, the perfect fifth.</p>
+<p>Most listeners hear a major chord as bright and settled, and a minor chord as darker or sadder, as with the scales they come from.</p>
+<h3 id="hearing-the-difference-on-one-string">Hearing the Difference on One String</h3>
+<p>You can hear major and minor before playing a chord, by playing each chord's notes one at a time on the fifth string.</p>
+<ol>
+<li>Play the open fifth string, A, the root.</li>
+<li>Play fret 4, C sharp, a major third above the root.</li>
+<li>Play fret 7, E, a perfect fifth above the root.</li>
+<li>Play the open string again.</li>
+<li>Play fret 3, C, a minor third above the root.</li>
+<li>Play fret 7 again.</li>
+</ol>
+<p>The first three notes are A major, and the last three are A minor.
+Play both groups a few times.
+Only the middle note changes, by one fret.</p>
+<p>The notes of a chord played one after another are called an arpeggio, or a broken chord.</p>
+<h3 id="naming-chords">Naming Chords</h3>
+<p>A major chord is usually written as its root letter alone, so G means G major.
+A minor chord is written as its root letter followed by a lowercase m, so A minor is written Am.</p>
+<p>Screen readers often read these symbols as words.
+Am may be read as the word &quot;am&quot;, and Em as &quot;em&quot;.
+This article writes chord names out in full, such as A minor, and gives each symbol once.</p>
+<h2 id="eight-open-chords">Eight Open Chords</h2>
+<p>An open chord is a chord played in the first few frets that uses some open strings.
+They're usually the first chords a guitarist learns.
+This article covers eight of them:</p>
+<ul role="list">
+<li>G major, written G.</li>
+<li>C major, written C.</li>
+<li>D major, written D.</li>
+<li>A major, written A.</li>
+<li>E major, written E.</li>
+<li>E minor, written Em.</li>
+<li>A minor, written Am.</li>
+<li>D minor, written Dm.</li>
+</ul>
+<p>Between them, they're enough for a lot of simple songs.</p>
+<p>Two other chords, F major and B minor, appear in many songs too.
+They're usually played as barre chords, also spelled bar chords, where one finger presses several strings at the same fret.
+Barre chords are a more advanced topic, for another article.
+F major also has a simpler version on four strings, with a barre over only two of them, described after D minor later in this article.</p>
+<p>You can hear each of them, and read their fingerings, in <a href="/unstrung/docs/what-is-unstrung/#the-chord-library">the chord library in unstrung</a>.</p>
+<h3 id="reading-the-chord-descriptions">Reading the Chord Descriptions</h3>
+<p>The fingers of the fretting hand are the index, middle, ring, and pinky.
+Chord charts often number them instead: index 1, middle 2, ring 3, and pinky 4.
+None of these chords use the thumb, which rests on the back of the neck.</p>
+<p>Each chord is described string by string, from the sixth string to the first.
+Each line gives the fret and finger, or says that the string is open or not played, and then the note the string sounds.
+A string marked not played is left out of the strum.</p>
+<p>In every chord here, the strings not played are the thickest ones, so leaving them out means starting the strum on a thinner string.
+Each chord says which string to start on.
+In all eight chords, the lowest note played is the root.</p>
+<p>Press each string with a fingertip, just on the headstock side of the fret, as described in <a href="/articles/meet-the-acoustic-guitar/#the-neck">the neck section of Meet the Acoustic Guitar</a>.
+Keep each finger arched, so that it touches only its own string.
+<a href="/articles/posture-and-technique/#fingertips-and-arched-fingers">The section on fingertips and arched fingers in Posture and Technique</a> describes the hand shape that makes this easier.</p>
+<h3 id="checking-a-chord-string-by-string">Checking a Chord String by String</h3>
+<p>Once your fingers are in place, pluck each string on its own, from the sixth to the first.</p>
+<ul role="list">
+<li>A clear note means that string is fine.</li>
+<li>A buzz usually means the finger needs to press harder or move closer to the fret.</li>
+<li>A short dull thud usually means another finger is touching that string, so arch your fingers more.</li>
+</ul>
+<p>This check works by ear and touch alone.
+It's worth doing every time you learn a new chord.</p>
+<h3 id="g-major">G Major</h3>
+<p>G major has the notes G, B, and D.
+Strum all six strings.</p>
+<ul role="list">
+<li>Sixth string - fret 3, ring finger, G.</li>
+<li>Fifth string - fret 2, middle finger, B.</li>
+<li>Fourth string - open, D.</li>
+<li>Third string - open, G.</li>
+<li>Second string - open, B.</li>
+<li>First string - fret 3, pinky, G.</li>
+</ul>
+<p>The lowest and highest notes are both G, two octaves apart.
+The ring finger on the sixth string and the pinky on the first stretch across the whole width of the fretboard, which can take some getting used to.</p>
+<p>This is the fingering I use.
+Many players use the middle, index, and ring fingers instead.
+Both are compared in the section on moving between chords, later in this article.</p>
+<h3 id="c-major">C Major</h3>
+<p>C major has the notes C, E, and G.
+Start the strum on the fifth string.</p>
+<ul role="list">
+<li>Sixth string - not played.</li>
+<li>Fifth string - fret 3, ring finger, C.</li>
+<li>Fourth string - fret 2, middle finger, E.</li>
+<li>Third string - open, G.</li>
+<li>Second string - fret 1, index finger, C.</li>
+<li>First string - open, E.</li>
+</ul>
+<p>The ring and middle fingers make the same shape as in G major, moved one string thinner.</p>
+<p>The open third and first strings sit between and beside fretted strings, so they're the easiest to mute by accident.
+Pluck each of them on its own to check.</p>
+<p>The open sixth string, E, is a note of the chord, so striking it isn't a wrong note.
+It does make the chord sound heavier, and most players leave it out.</p>
+<h3 id="d-major">D Major</h3>
+<p>D major has the notes D, F sharp, and A.
+Start the strum on the fourth string.</p>
+<ul role="list">
+<li>Sixth string - not played.</li>
+<li>Fifth string - not played.</li>
+<li>Fourth string - open, D.</li>
+<li>Third string - fret 2, index finger, A.</li>
+<li>Second string - fret 3, ring finger, D.</li>
+<li>First string - fret 2, middle finger, F sharp.</li>
+</ul>
+<p>The index and middle fingers are both at fret 2, on the third and first strings.
+The ring finger is between them, on the second string, one fret toward the body.
+The ring and middle fingers make the same shape as in G major and C major, moved to the two thinnest strings.</p>
+<p>Keep the sixth string out of the strum.
+Its E isn't in the chord, and it clashes.
+The open fifth string, A, is in the chord, so striking it isn't as noticeable, but D major sounds most settled with D as the lowest note.</p>
+<h3 id="a-major">A Major</h3>
+<p>A major has the notes A, C sharp, and E.
+Start the strum on the fifth string.</p>
+<ul role="list">
+<li>Sixth string - not played.</li>
+<li>Fifth string - open, A.</li>
+<li>Fourth string - fret 2, middle finger, E.</li>
+<li>Third string - fret 2, index finger, A.</li>
+<li>Second string - fret 2, ring finger, C sharp.</li>
+<li>First string - open, E.</li>
+</ul>
+<p>Three fingers share fret 2 on three neighboring strings.
+There isn't room for all three right against the fret, so they won't all be the same distance from it.</p>
+<p>This is the fingering I use, and it feels unusual at first, because the index finger is between the middle and ring fingers.
+Many players use the index, middle, and ring fingers in order, from the fourth string to the second.
+Both are compared in the section on moving between chords.</p>
+<p>The ring finger on the second string can easily touch the open first string.
+Pluck the first string on its own to check that it rings.</p>
+<h3 id="e-major">E Major</h3>
+<p>E major has the notes E, G sharp, and B.
+Strum all six strings.</p>
+<ul role="list">
+<li>Sixth string - open, E.</li>
+<li>Fifth string - fret 2, middle finger, B.</li>
+<li>Fourth string - fret 2, ring finger, E.</li>
+<li>Third string - fret 1, index finger, G sharp.</li>
+<li>Second string - open, B.</li>
+<li>First string - open, E.</li>
+</ul>
+<p>The middle and ring fingers sit side by side at fret 2.
+The index finger is on the next thinner string, one fret toward the headstock.
+There are three E's in this chord, on the sixth, fourth, and first strings.</p>
+<h3 id="e-minor">E Minor</h3>
+<p>E minor has the notes E, G, and B.
+Strum all six strings.</p>
+<ul role="list">
+<li>Sixth string - open, E.</li>
+<li>Fifth string - fret 2, middle finger, B.</li>
+<li>Fourth string - fret 2, ring finger, E.</li>
+<li>Third string - open, G.</li>
+<li>Second string - open, B.</li>
+<li>First string - open, E.</li>
+</ul>
+<p>E minor is E major with the index finger lifted.
+The third string changes from G sharp to G, and the major third becomes a minor third.
+Play E major and E minor one after the other, lifting and replacing the index finger.
+It's the clearest way to hear major and minor on the guitar.</p>
+<p>Some players use the index and middle fingers for E minor instead of the middle and ring.
+Either works, and the choice depends on which chord comes next.</p>
+<h3 id="a-minor">A Minor</h3>
+<p>A minor has the notes A, C, and E.
+Start the strum on the fifth string.</p>
+<ul role="list">
+<li>Sixth string - not played.</li>
+<li>Fifth string - open, A.</li>
+<li>Fourth string - fret 2, middle finger, E.</li>
+<li>Third string - fret 2, ring finger, A.</li>
+<li>Second string - fret 1, index finger, C.</li>
+<li>First string - open, E.</li>
+</ul>
+<p>A minor is the same shape as E major, moved one string thinner.</p>
+<p>Compare it with A major.
+The only note that changes is on the second string: C sharp at fret 2 becomes C at fret 1.</p>
+<h3 id="d-minor">D Minor</h3>
+<p>D minor has the notes D, F, and A.
+Start the strum on the fourth string.</p>
+<ul role="list">
+<li>Sixth string - not played.</li>
+<li>Fifth string - not played.</li>
+<li>Fourth string - open, D.</li>
+<li>Third string - fret 2, middle finger, A.</li>
+<li>Second string - fret 3, ring finger, D.</li>
+<li>First string - fret 1, index finger, F.</li>
+</ul>
+<p>Compare it with D major.
+The only note that changes is on the first string: F sharp at fret 2 becomes F at fret 1.</p>
+<h3 id="f-major-on-four-strings">F Major on Four Strings</h3>
+<p>F major has the notes F, A, and C.
+The full chord is a barre chord, but this version uses only the four thinnest strings.
+Start the strum on the fourth string.</p>
+<ul role="list">
+<li>Sixth string - not played.</li>
+<li>Fifth string - not played.</li>
+<li>Fourth string - fret 3, ring finger, F.</li>
+<li>Third string - fret 2, middle finger, A.</li>
+<li>Second string - fret 1, index finger, C.</li>
+<li>First string - fret 1, index finger, F.</li>
+</ul>
+<p>The index finger lies flat across the second and first strings at fret 1, pressing both.
+That's a small barre, over two strings instead of six, and a gentle first step toward barre chords.
+Check both of those strings on their own, since one of them often buzzes or sounds dull at first.</p>
+<p>The ring and middle fingers make the same pair as in G major and C major, on the fourth and third strings.</p>
+<h3 id="major-and-minor-pairs">Major and Minor Pairs</h3>
+<p>Three of the major chords have a minor partner in this article.</p>
+<ul role="list">
+<li>E major to E minor - the third string moves from fret 1 to open.</li>
+<li>A major to A minor - the second string moves from fret 2 to fret 1.</li>
+<li>D major to D minor - the first string moves from fret 2 to fret 1.</li>
+</ul>
+<p>In each pair, one note moves one fret toward the headstock, and that note is the third.</p>
+<h2 id="moving-between-chords">Moving Between Chords</h2>
+<p>Knowing a chord and getting to it in time are different skills.
+Songs change chords on a beat, and most of the practice goes into the changes.
+How you finger each chord can make those changes shorter.</p>
+<h3 id="fingering-and-voicing">Fingering and Voicing</h3>
+<p>A voicing is the choice of which notes a chord sounds, and on which strings and frets.
+A fingering is the choice of which finger presses each string.
+The same voicing can have more than one fingering, and they sound exactly the same.</p>
+<p>So a fingering can be chosen for what comes next.
+A finger that's already in the right place for the next chord doesn't have to move.</p>
+<h3 id="anchor-fingers">Anchor Fingers</h3>
+<p>An anchor finger stays on the same string at the same fret through a change from one chord to another.
+It's also called a pivot finger.
+Your hand moves around it, and it gives you a fixed point to find the next chord from by touch.</p>
+<p>A minor to C major has two anchors.</p>
+<ul role="list">
+<li>The index finger stays on the second string, fret 1.</li>
+<li>The middle finger stays on the fourth string, fret 2.</li>
+<li>Only the ring finger moves, from the third string, fret 2, to the fifth string, fret 3.</li>
+</ul>
+<p>Those two chords share the notes C and E, played at the same places, which is why two fingers can stay.</p>
+<p>Other anchors in these chords:</p>
+<ul role="list">
+<li>C major to F major - the index finger stays on the second string, fret 1, and lies flat to cover the first string too.</li>
+<li>E major to E minor - the middle and ring fingers stay, and the index finger lifts.</li>
+<li>D major to D minor - the ring finger stays on the second string, fret 3.</li>
+<li>G major to E minor, with the fingering of G in this article - the middle finger stays on the fifth string, fret 2.</li>
+</ul>
+<h3 id="guide-fingers">Guide Fingers</h3>
+<p>A guide finger stays on its string and slides along it to a new fret, without lifting.
+Ease the pressure while it slides, so the string doesn't squeak or sound, then press again at the new fret.
+Like an anchor, it keeps your hand in touch with where it is.</p>
+<p>My fingering of A major is built around one anchor and two guides.</p>
+<ul role="list">
+<li>D major to A major - the index finger stays on the third string, fret 2, as an anchor, and the ring finger slides along the second string from fret 3 to fret 2.</li>
+<li>A major to E major - the index finger slides along the third string from fret 2 to fret 1.</li>
+</ul>
+<p>So the index finger stays on the third string through all three chords, D, A, and E.
+Those three chords often appear together in songs.</p>
+<h3 id="two-ways-to-play-g">Two Ways to Play G</h3>
+<p>These are two fingerings of the same G major voicing.</p>
+<p>The fingering in this article:</p>
+<ul role="list">
+<li>Sixth string - fret 3, ring finger.</li>
+<li>Fifth string - fret 2, middle finger.</li>
+<li>First string - fret 3, pinky.</li>
+</ul>
+<p>The other common fingering:</p>
+<ul role="list">
+<li>Sixth string - fret 3, middle finger.</li>
+<li>Fifth string - fret 2, index finger.</li>
+<li>First string - fret 3, ring finger.</li>
+</ul>
+<p>The other fingering uses the three stronger fingers and leaves the pinky free.
+It's the one unstrung's chord library lists, and it's often the first one people are shown.</p>
+<p>In the fingering in this article, the ring and middle fingers make a pair with a fixed shape.
+The ring finger is on the thicker string, at fret 3, and the middle finger is on the next thinner string, at fret 2.
+That pair appears in four chords.</p>
+<ul role="list">
+<li>G major - the pair is on the sixth and fifth strings.</li>
+<li>C major - the pair moves one string thinner, to the fifth and fourth strings, and the index finger goes on the second string, fret 1.</li>
+<li>F major - the pair moves one more string thinner, to the fourth and third strings, and the index finger lies across the second and first strings at fret 1.</li>
+<li>D major - the pair moves to the second and first strings, and the index finger goes on the third string, fret 2.</li>
+</ul>
+<p>Changing from G to C, the pair moves one string and keeps its shape.
+With the other fingering, every finger moves to a new place for C.</p>
+<p>Changing from G to D, the other fingering has an advantage.
+Its ring finger stays at fret 3 and moves only from the first string to the second, and its index finger stays at fret 2 and moves from the fifth string to the third.
+With the fingering in this article, the pair keeps its shape but moves across the whole fretboard.</p>
+<p>So if a song changes mostly between G and C, the fingering in this article makes the change shorter.
+If it changes mostly between G and D, some players find the other fingering quicker.
+I use the fingering in this article for both, because the pair keeps its shape for G, C, and D.</p>
+<h3 id="two-ways-to-play-a">Two Ways to Play A</h3>
+<p>These are two fingerings of the same A major voicing.</p>
+<p>The fingering in this article:</p>
+<ul role="list">
+<li>Fourth string - fret 2, middle finger.</li>
+<li>Third string - fret 2, index finger.</li>
+<li>Second string - fret 2, ring finger.</li>
+</ul>
+<p>The other common fingering:</p>
+<ul role="list">
+<li>Fourth string - fret 2, index finger.</li>
+<li>Third string - fret 2, middle finger.</li>
+<li>Second string - fret 2, ring finger.</li>
+</ul>
+<p>The other fingering is the natural order of the fingers, and it's the one unstrung's chord library lists.</p>
+<p>The fingering in this article gives the changes with D and E described in the section on guide fingers.
+It also gives an anchor going to A minor, which has the middle finger on the fourth string, fret 2.
+With the other fingering, the index finger moves from the third string to the fourth going from D to A, and back again going from A to E.</p>
+<p>Some players press all three strings at fret 2 with one finger laid flat across them.
+That leaves the other fingers free, but it's harder to keep the open first string ringing.</p>
+<h3 id="moving-a-shape">Moving a Shape</h3>
+<p>Sometimes no finger stays, but the hand keeps its shape and moves as a whole.</p>
+<p>E major and A minor are the same shape, one string apart.
+To change from E to A minor, keep the three fingers in their shape and move them together one string thinner.</p>
+<p>The pair of ring and middle fingers in G, C, F, and D, described in the section on two ways to play G, works the same way.</p>
+<h3 id="chords-that-often-go-together">Chords That Often Go Together</h3>
+<p>Some groups of these chords come up together often, because they belong to the same key.
+Keys are a subject for another article.</p>
+<ul role="list">
+<li>G major, C major, D major, E minor, and A minor.</li>
+<li>D major, G major, A major, and E minor.</li>
+<li>A major, D major, and E major.</li>
+<li>C major, F major, G major, A minor, and D minor.</li>
+</ul>
+<p>The changes within these groups are the ones worth practicing first, such as G to C, G to D, C to F, D to A, A to E, and A minor to C.</p>
+<h3 id="practicing-a-change">Practicing a Change</h3>
+<p>Practice one change at a time, between two chords.</p>
+<ol>
+<li>Place the first chord and check it string by string.</li>
+<li>Notice which fingers can stay, which can slide, and which have to move.</li>
+<li>Lift only the fingers that have to move, and place the second chord.</li>
+<li>Check the second chord string by string.</li>
+<li>Go back and forth slowly, without strumming, until your fingers land without searching.</li>
+<li>Strum each chord once, at a slow, steady count, and change on the count even if a chord isn't perfect yet.</li>
+</ol>
+<p>Try to lift and land the moving fingers together, rather than one at a time.
+Keep them close to the strings while they move.</p>
+<p>Counting how many changes you can make in one minute is a simple way to measure progress from day to day.</p>
+<p>When a change feels comfortable, you can practice it with a <a href="/unstrung/docs/what-is-unstrung/#chord-progressions">chord progression in unstrung</a>, starting at a slow tempo.</p>
+<h2 id="glossary">Glossary</h2>
+<ul role="list">
+<li>Anchor finger - a finger that stays on the same string at the same fret through a change from one chord to another, also called a pivot finger.</li>
+<li>Arpeggio - the notes of a chord played one after another, also called a broken chord.</li>
+<li>Barre chord - a chord in which one finger presses several strings at the same fret, also spelled bar chord.</li>
+<li>Chord - three or more different notes played at the same time.</li>
+<li>Fingering - the choice of which finger presses each string in a chord.</li>
+<li>Guide finger - a finger that stays on its string and slides along it to a new fret during a chord change.</li>
+<li>Interval - the distance between two notes.</li>
+<li>Major chord - a root, the note a major third above it, and the note a perfect fifth above it.</li>
+<li>Major third - an interval of four half steps.</li>
+<li>Minor chord - a root, the note a minor third above it, and the note a perfect fifth above it.</li>
+<li>Minor third - an interval of three half steps.</li>
+<li>Open chord - a chord played in the first few frets that uses some open strings.</li>
+<li>Perfect fifth - an interval of seven half steps.</li>
+<li>Pivot finger - another name for an anchor finger.</li>
+<li>Quality - the word major, minor, or perfect in an interval's name, which fixes its size in half steps.</li>
+<li>Root - the note a chord is named after.</li>
+<li>Strum - to sweep a pick, fingers, or thumb across several strings in one motion.</li>
+<li>Triad - a chord of three notes, a root with a third and a fifth above it.</li>
+<li>Voicing - the choice of which notes a chord sounds, and on which strings and frets.</li>
+</ul>
+
+      </main>
+
+      <footer class="site-footer">
+        <p>Comments? Email <a href="mailto:feedback@eyesunstrung.vip">feedback at eyesunstrung.vip</a></p>
+        <ul role="list">
+          <li><a href="https://github.com/joeldodson/eyesunstrung">eyesunstrung on GitHub</a></li>
+          <li><a href="https://github.com/joeldodson/unstrungApp">unstrungApp on GitHub</a></li>
+        </ul>
+        <p>Site last updated <time datetime="2026-12-03">December 3, 2026</time></p>
+        <p>&copy; 2024&ndash;2026 Joel Dodson</p>
+      </footer>
+      </div>
+    </div>
+  </body>
+</html>
