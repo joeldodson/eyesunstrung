@@ -8,6 +8,7 @@ It covers the names of the notes, the notes the open strings play, how to work o
 It assumes no musical background.
 It does assume you know the parts of the guitar, such as the strings, frets, and headstock, and that the strings are numbered from the thinnest, the first, to the thickest, the sixth.
 [Meet the Acoustic Guitar](/articles/meet-the-acoustic-guitar/) covers all of that.
+[Posture and Technique](/articles/posture-and-technique/) describes how to sit with the guitar and place your hands, and is worth reading before you start playing notes.
 
 If you want to know why notes and scales work the way they do, [Physics, Math, and Music](/articles/physics-math-and-music/) goes into the science behind them.
 Read it if you are interested in the physics and math behind Western music.
@@ -122,6 +123,7 @@ Every other note on the guitar can be found by counting frets from one of them.
 Each fret raises the pitch of a string by a half step.
 Frets are numbered from the headstock end, so fret 1 is the one nearest the headstock.
 Pressing a string at a fret means holding it against the fretboard just on the headstock side of that fret, as described in [the neck section of Meet the Acoustic Guitar](/articles/meet-the-acoustic-guitar/#the-neck).
+Press with your fingertip, as described in [the fretting hand section of Posture and Technique](/articles/posture-and-technique/#the-fretting-hand).
 
 To find the note at a fret, start from the open string's note and count through the twelve notes, one half step per fret.
 Remember that B to C and E to F are only one fret apart.

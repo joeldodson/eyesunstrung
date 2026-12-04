@@ -34,6 +34,8 @@ Six strings run nearly the whole length.
 The body is a hollow wooden box with a curved outline.
 It's wide at the bottom, narrow in the middle, and a bit smaller at the top.
 The narrow part in the middle is called the waist.
+The two rounded sections on either side of it are called bouts.
+The wide section at the bottom is the lower bout, and the smaller section nearer the neck is the upper bout.
 
 The flat wooden face is the front, though it's also called the top or the soundboard.
 Opposite it is the back, and the sides connect the two.
@@ -61,7 +63,7 @@ At the bottom of the body, the end farthest from the neck, is a metal strap butt
 Some guitars have a second one near where the neck joins the body.
 They're for attaching a strap.
 
-Some guitars have a cutaway, a place where the upper body is scooped away so your hand can reach the highest frets.
+Some guitars have a cutaway, a place where the upper bout is scooped away so your hand can reach the highest frets.
 If yours has one, you'll feel the body curve inward near the neck.
 
 ## The Strings
@@ -151,12 +153,14 @@ A left-handed guitar is held the other way round.
 It rests on your left thigh, the neck points to your right, your right hand frets, and your left hand plucks or strums.
 The description of the guitar itself is the same.
 
+[Posture and Technique](/articles/posture-and-technique/) describes other ways to rest the guitar, and how to shape and use both hands, in more detail.
+
 ## Exploring a Guitar by Touch
 
 Rest the guitar flat across your lap, with the front facing up and the neck pointing to your left.
 Up and down still describe the guitar, so in this position down is toward your right.
 
-1. Trace the outline of the body with both hands, finding the wide lower section, the waist, and the smaller upper section.
+1. Trace the outline of the body with both hands, finding the wide lower bout, the waist, and the smaller upper bout.
 2. Find the soundhole with your fingertips and feel its round edge.
 3. Move down to the bridge and find the saddle, then the six pins in a row just below it.
 4. Follow one string from the bridge, across the soundhole, and along the neck to the headstock.
@@ -185,9 +189,10 @@ Both types are held and played the same way, so everything about playing applies
 ## Glossary
 
 - Body - the large hollow section of the guitar that makes the sound loud.
+- Bout - one of the two rounded sections of the body on either side of the waist, the lower bout at the bottom and the upper bout nearer the neck.
 - Bridge - the block of wood glued to the front, below the soundhole, that anchors the strings.
 - Bridge pins - six small pegs that hold the string ends in the bridge.
-- Cutaway - a scooped-out part of the upper body, beside the neck, that lets your hand reach the highest frets.
+- Cutaway - a scooped-out part of the upper bout, beside the neck, that lets your hand reach the highest frets.
 - Fret - a thin metal bar set across the fretboard, where pressing a string down on its headstock side changes the string's pitch.
 - Fretboard - the flat front surface of the neck, where the frets are set.
 - Headstock - the end of the neck that holds the tuning machines.

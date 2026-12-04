@@ -32,9 +32,17 @@ This is a description of an acoustic guitar.
 It assumes no prior knowledge, so it is very basic.
 It might be useful for terminology though, even if you have some experience.
 
-## [Notes and Scales on the Guitar](/articles/notes-and-scales-on-the-guitar/)
+## [Posture and Technique](/articles/posture-and-technique/)
 
 Prompter's Note: YACC (Yet Another Claude Collaboration, shout-out to old compiler people).
+It's very important to understand proper posture and technique from the beginning.
+Read this and practice it while reading subsequent articles.
+It covers not only how to sit and hold the guitar, but techniques and form for fingering the frets and picking and strumming the strings.
+The better your form from the beginning, the quicker you will learn and play comfortably.
+
+## [Notes and Scales on the Guitar](/articles/notes-and-scales-on-the-guitar/)
+
+Prompter's Note: Indeed, YACC.
 This article is a very basic introduction to the natural notes and accidentals in the chromatic scale.
 It also introduces the major and minor scales and explores the fretboard.
 

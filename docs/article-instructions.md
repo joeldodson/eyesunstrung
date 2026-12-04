@@ -93,6 +93,10 @@ Physics, Math, and Music was written before this rule and has several sentences 
 - Links within the site start with a slash, from the site's root. The build stops on a relative link such as `meet-the-acoustic-guitar/`, and on a link to a page or heading that does not exist.
 - Link to another article as /articles/ followed by its file name without .md and a trailing slash, for example [Physics, Math, and Music](/articles/physics-math-and-music/).
 - Add #heading-id to link to a section of an article, or to a heading in the same article.
+- Always link another article the first time an article mentions it.
+  Later mentions don't always need the link, especially when one section mentions it more than once; then link the first mention in that section.
+  If an article is mentioned again a few sections after the last link to it, link it again.
+  A guideline from Joel, 2026-12-03, not a rule the build checks.
 - unstrung's documents are at /unstrung/docs/ followed by the document's name, for example [What Is unstrung?](/unstrung/docs/what-is-unstrung/).
 - To make a link open in a new tab, end its text with "(opens in new tab)", for example [the unstrung web app (opens in new tab)](/unstrung/app/). The site adds what the browser needs, and the words warn a screen reader user. Nothing else opens a new tab.
 

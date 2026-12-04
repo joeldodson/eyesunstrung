@@ -10,6 +10,7 @@ It ends with ways to move from one chord to the next with as little effort as po
 
 It assumes you know the parts of the guitar and how the strings and frets are numbered, as described in [Meet the Acoustic Guitar](/articles/meet-the-acoustic-guitar/).
 It also assumes you know the note names, half steps and whole steps, and the major and minor scales, as described in [Notes and Scales on the Guitar](/articles/notes-and-scales-on-the-guitar/).
+It helps to have read [Posture and Technique](/articles/posture-and-technique/) too, especially its section on the fretting hand.
 It doesn't assume you've played a chord before.
 
 ## What a Chord Is
@@ -28,6 +29,7 @@ Several fingers press the strings at once, you strum, and several notes sound to
 
 To strum is to sweep a pick, or the fingers or thumb of your strumming hand, across several strings in one motion.
 Most chords are strummed, though the notes of a chord can also be plucked one at a time.
+Posture and Technique describes [how to strum with a pick](/articles/posture-and-technique/#strumming-with-a-pick) and [how to strum with your hand](/articles/posture-and-technique/#strumming-with-your-hand).
 
 A chord strummed on six strings doesn't have six different notes.
 The chords in this article have three, and some of them are repeated in different octaves on different strings.
@@ -40,7 +42,7 @@ What a chord sounds like depends on the distances between its notes.
 ### Intervals
 
 The distance between two notes is called an interval.
-Notes and Scales on the Guitar measured distances in half steps, one fret each.
+[Notes and Scales on the Guitar](/articles/notes-and-scales-on-the-guitar/) measured distances in half steps, one fret each.
 Intervals also have names, and the names come from counting letters in the musical alphabet.
 
 Count from the lower note to the higher one, including both.
@@ -166,6 +168,7 @@ In all eight chords, the lowest note played is the root.
 
 Press each string with a fingertip, just on the headstock side of the fret, as described in [the neck section of Meet the Acoustic Guitar](/articles/meet-the-acoustic-guitar/#the-neck).
 Keep each finger arched, so that it touches only its own string.
+[The section on fingertips and arched fingers in Posture and Technique](/articles/posture-and-technique/#fingertips-and-arched-fingers) describes the hand shape that makes this easier.
 
 ### Checking a Chord String by String
 
