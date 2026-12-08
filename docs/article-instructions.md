@@ -125,6 +125,7 @@ Every heading gets an id made from its text:
 - Short declarative sentences. Occasionally a longer sentence for explanation.
 - First person is allowed sparingly, for honest hedges and brief practical asides, such as "I'd get to know it early" or a note about what Joel does on his own guitar.
 - Do not invent personal anecdotes. Only use first-person details Joel supplies.
+- Explain how to work things out instead of giving lists to memorize. Introducing Keys shows how to build the notes of any key from its scale pattern, step by step, and does not list every key's notes and chords. Readers who like to memorize can, and the rest will pick up what they use as they play. Joel's preference, 2026-12-07.
 - Hedge honestly when guitars or practices vary: "usually", "on most guitars", "yours may differ".
 - Admit limits. If a detail is unconfirmed, leave it out or flag it to Joel, and do not assert it. For example, a claim about which way classical guitar tuning knobs turn was removed because it was never confirmed.
 - The best example of the target style is Meet the Acoustic Guitar, `articlesWorkspace/meet-the-acoustic-guitar.md`.
