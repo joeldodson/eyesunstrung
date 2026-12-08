@@ -9,6 +9,15 @@ This is a simple page with a heading for each article.
 Below the heading is a blurb I like to call "Prompter's Note."
 It's analogous to an Editor's Note: I'm injecting some insight, or maybe some context, and a very brief summary.
 
+As articles get deeper into the ideas of Western music, they might get a little terminology heavy.
+Much of that terminology is building on ideas introduced in earlier articles.
+Approach these articles like practice.
+Make sure you understand each one and have internalized the ideas and topics decently well before moving to the next article.
+It's a good idea to go back and reread the earlier articles to refresh your understanding.
+What was a little fuzzy on first, or second, reading might make much more sense, and help you make more connections with future material.
+Take your time and be patient.
+It's unlikely you'll fully understand, especially the later articles, without focused rereading.
+
 ## [Introduction to eyesunstrung](/articles/introduction/)
 
 Prompter's Note: This article is not LLM-written.
@@ -48,8 +57,15 @@ It also introduces the major and minor scales and explores the fretboard.
 
 ## [Introducing Chords](/articles/introducing-chords/)
 
-Prompter's Note: That's right, YACC.
+Prompter's Note: Yes, YACC, and you can assume so going forward unless stated otherwise.
 Now that we've covered notes and scales, chords tend to be the best way to get started playing guitar.
 This article introduces the most common open chords, played near the headstock with some strings left open.
 Read the sections on what a chord is and the distance between notes, then treat the sections on each chord and on moving between chords as reference material.
 When you want to work on a specific chord, or a change between two chords, read the relevant sections.
+
+## [Introducing Keys](/articles/introducing-keys/)
+
+Prompter's Note: Introducing Chords mentioned keys and promised to explain them later.
+This article does that: what a key is, how it relates to scales and chords, and why so much music is organized around one.
+It also covers the circle of fifths, which is usually taught with a chart.
+The ideas behind it are useful and can be understood independently of any charts.

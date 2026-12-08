@@ -121,6 +121,7 @@ Every heading gets an id made from its text:
 - Plain, direct, and complete. Say what the thing is, then what matters about it.
 - Slightly looser than a reference manual. Use contractions. A short reassuring line is fine, such as "It's simpler than it first seems."
 - No clever humor, no jokes, no casual irreverence, no enthusiasm padding.
+- That rule is for Claude's writing. Joel sometimes adds humor of his own, such as the Blues Brothers line "it's in A minor, a good country key" in Introducing Keys. Keep his, and don't flag it as a breach of the voice. He'll consider a suggestion that is genuinely clever and dry, offered separately, never written into the draft. Settled 2026-12-07.
 - Short declarative sentences. Occasionally a longer sentence for explanation.
 - First person is allowed sparingly, for honest hedges and brief practical asides, such as "I'd get to know it early" or a note about what Joel does on his own guitar.
 - Do not invent personal anecdotes. Only use first-person details Joel supplies.
