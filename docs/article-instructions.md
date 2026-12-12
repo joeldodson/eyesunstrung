@@ -123,8 +123,8 @@ Every heading gets an id made from its text:
 - No clever humor, no jokes, no casual irreverence, no enthusiasm padding.
 - That rule is for Claude's writing. Joel sometimes adds humor of his own, such as the Blues Brothers line "it's in A minor, a good country key" in Introducing Keys. Keep his, and don't flag it as a breach of the voice. He'll consider a suggestion that is genuinely clever and dry, offered separately, never written into the draft. Settled 2026-12-07.
 - Short declarative sentences. Occasionally a longer sentence for explanation.
-- First person is allowed sparingly, for honest hedges and brief practical asides, such as "I'd get to know it early" or a note about what Joel does on his own guitar.
-- Do not invent personal anecdotes. Only use first-person details Joel supplies.
+- Claude does not write in the first person, even with details Joel supplies. The articles are presented as written by Claude, and Joel doesn't want Claude's writing mistaken for his own. Settled 2026-12-11.
+- First-person passages in articles are Joel's own edits, in his voice. Keep them, and don't add to them.
 - Explain how to work things out instead of giving lists to memorize. Introducing Keys shows how to build the notes of any key from its scale pattern, step by step, and does not list every key's notes and chords. Readers who like to memorize can, and the rest will pick up what they use as they play. Joel's preference, 2026-12-07.
 - Hedge honestly when guitars or practices vary: "usually", "on most guitars", "yours may differ".
 - Admit limits. If a detail is unconfirmed, leave it out or flag it to Joel, and do not assert it. For example, a claim about which way classical guitar tuning knobs turn was removed because it was never confirmed.
