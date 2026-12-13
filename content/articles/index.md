@@ -69,3 +69,10 @@ Prompter's Note: Introducing Chords mentioned keys and promised to explain them 
 This article does that: what a key is, how it relates to scales and chords, and why so much music is organized around one.
 It also covers the circle of fifths, which is usually taught with a chart.
 The ideas behind it are useful and can be understood independently of any charts.
+
+## [Practicing Scales, Including Pentatonics](/articles/practicing-scales-including-pentatonics/)
+
+Prompter's Note: With some understanding of chords and keys, let's go back to scales.
+The article starts with a very popular way to play the major and natural minor scales by keeping your fretting hand in one place and moving between the strings.
+It explains how this simplifies playing scales in different keys.
+Then the major and minor pentatonic scales are introduced, including the patterns for playing them.
