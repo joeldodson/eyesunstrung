@@ -1,11 +1,11 @@
 ---
 title: "Practicing Scales, Including Pentatonics"
-description: "How to practice scales with the hand in one place, one finger per fret, using the major and natural minor scales in A, and how the major and minor pentatonic scales come from them."
+description: "How to practice scales with the hand mostly in one place, one finger per fret, using the major and natural minor scales in A, and how the major and minor pentatonic scales come from them."
 ---
 
-This article shows how to practice scales with your hand in one place on the neck, playing across all six strings instead of along one.
+This article shows how to practice scales with your hand mostly in one place on the neck, playing across all six strings instead of along one.
 It covers the major and natural minor scales, then the major and minor pentatonic scales, which guitarists often call the pentatonics.
-Every example is in the key of A, and every scale starts on the sixth string at fret 5.
+The main exercises are in A, and each one starts on the sixth string at fret 5.
 
 It assumes you know the note names, half steps and whole steps, and the major and natural minor scale patterns, as described in [Notes and Scales on the Guitar](/articles/notes-and-scales-on-the-guitar/).
 It also assumes you know what a key is and what relative keys are, as described in [Introducing Keys](/articles/introducing-keys/).
@@ -37,6 +37,7 @@ Players often name a position by the fret under the index finger.
 With your index finger at fret 5, you're in fifth position.
 
 A scale played in one position is often called a box, because the hand stays inside a block of four frets.
+In the natural minor exercise, your hand moves one fret toward the headstock for the third string, then moves back.
 "The box" most often means one particular minor pentatonic position, described later in this article.
 Teachers name and number positions differently, so the same shape can have several names.
 
@@ -59,6 +60,8 @@ These numbers are called scale degrees.
 The degrees are measured against the major scale.
 [The comparison of the major and minor scales in Notes and Scales on the Guitar](/articles/notes-and-scales-on-the-guitar/#how-major-and-minor-differ) showed that the third, sixth, and seventh notes of the natural minor scale are each a half step lower than in the major scale.
 So in a minor scale they are called the flat third, the flat sixth, and the flat seventh.
+In A minor the third is C.
+It's called the flat third because it's a half step lower than C sharp, the third of A major, not because it's a flat note.
 
 The root, the third, and the fifth are worth knowing in any position.
 They're the notes of the chord built on the root, as [Introducing Chords](/articles/introducing-chords/) describes.
@@ -180,6 +183,13 @@ It also covers two octaves, from A at fret 5 of the sixth string to A at fret 5 
 7. On the first string, play A at fret 5 with your index finger.
 
 Then play it back down.
+Coming down, the shift happens in reverse.
+
+1. On the second string, play G at fret 8 with your pinky, F at fret 6 with your middle finger, and E at fret 5 with your index finger.
+2. Move your hand one fret toward the headstock, so your index finger is at fret 4.
+3. On the third string, play D at fret 7 with your pinky, C at fret 5 with your middle finger, and B at fret 4 with your index finger.
+4. Move your hand back one fret toward the body, so your index finger is at fret 5 again.
+5. On the fourth string, play A at fret 7 with your ring finger and G at fret 5 with your index finger, and carry on down as you came up.
 
 The third string is the one place where this position leaves four frets.
 Fingerings for it vary.
@@ -224,7 +234,7 @@ The name comes from the Greek for five tones.
 
 The major and natural minor scales each have two half steps.
 The pentatonic scales leave out one note from each of those half steps, so they have no half steps at all.
-The notes left out are the ones most likely to clash with the chords underneath.
+With no half steps, it's hard to land on a note that grates against the chord underneath, though which notes sound most settled still depends on the chord.
 That's why the pentatonic scales are where most guitarists start improvising.
 They're also common in blues, rock, country, and folk melodies.
 
@@ -345,7 +355,9 @@ Evenness matters more than speed, and speed comes from it.
 
 A metronome keeps you honest.
 Start with one note to each click, at a tempo where you never have to pause to find the next note, such as 60 beats per minute.
-When that's easy, raise the tempo a little, or play two notes to each click.
+When that's easy, raise the tempo a little.
+Another step is to halve the tempo and play two even notes to each click.
+The speed is the same, and you learn to place a note halfway between clicks.
 unstrung has [a metronome](/unstrung/docs/features/#metronome) that goes as slow as 15 beats per minute.
 
 Play up and back down without stopping at the top.
@@ -386,6 +398,84 @@ Scales are for making music, not only for practice.
 Play a few notes of a scale in any order, slowly, and end on the root.
 Listen for how the root sounds like home.
 That's the start of improvising.
+
+## Quick Reference
+
+These lists repeat the four main shapes from earlier in this article in a shorter form, one list for the frets and one for the fingers.
+Each runs from the sixth string to the first, going up, with your index finger at fret 4 for the major shapes and at fret 5 for the minor shapes.
+Use whichever list you need while your hands are on the guitar.
+
+### A Major by Fret
+
+- Sixth string - 5, 7.
+- Fifth string - 4, 5, 7.
+- Fourth string - 4, 6, 7.
+- Third string - 4, 6, 7.
+- Second string - 5, 7.
+- First string - 4, 5.
+
+### A Major by Finger
+
+- Sixth string - middle, pinky.
+- Fifth string - index, middle, pinky.
+- Fourth string - index, ring, pinky.
+- Third string - index, ring, pinky.
+- Second string - middle, pinky.
+- First string - index, middle.
+
+### A Natural Minor by Fret
+
+- Sixth string - 5, 7, 8.
+- Fifth string - 5, 7, 8.
+- Fourth string - 5, 7.
+- Third string - 4, 5, 7.
+- Second string - 5, 6, 8.
+- First string - 5.
+
+### A Natural Minor by Finger
+
+- Sixth string - index, ring, pinky.
+- Fifth string - index, ring, pinky.
+- Fourth string - index, ring.
+- Third string - move one fret toward the headstock, then index, middle, pinky.
+- Second string - move back one fret toward the body, then index, middle, pinky.
+- First string - index.
+
+### A Major Pentatonic by Fret
+
+- Sixth string - 5, 7.
+- Fifth string - 4, 7.
+- Fourth string - 4, 7.
+- Third string - 4, 6.
+- Second string - 5, 7.
+- First string - 5.
+
+### A Major Pentatonic by Finger
+
+- Sixth string - middle, pinky.
+- Fifth string - index, pinky.
+- Fourth string - index, pinky.
+- Third string - index, ring.
+- Second string - middle, pinky.
+- First string - middle.
+
+### A Minor Pentatonic by Fret
+
+- Sixth string - 5, 8.
+- Fifth string - 5, 7.
+- Fourth string - 5, 7.
+- Third string - 5, 7.
+- Second string - 5, 8.
+- First string - 5, 8.
+
+### A Minor Pentatonic by Finger
+
+- Sixth string - index, pinky.
+- Fifth string - index, ring.
+- Fourth string - index, ring.
+- Third string - index, ring.
+- Second string - index, pinky.
+- First string - index, pinky.
 
 ## Glossary
 

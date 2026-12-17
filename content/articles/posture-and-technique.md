@@ -119,7 +119,16 @@ Across the neck, it's near the middle of the back, halfway between the thick-str
 With one finger at each fret, this is often called one finger per fret.
 It's a good home position for the hand, and the frets around the 5th are far enough apart for your fingers to fit without crowding.
 
-Now play each note in turn, index, middle, ring, then pinky, and listen.
+Now play the four notes one at a time and listen.
+When several fingers press the same string, only the one nearest the body sets the note, so add the fingers one at a time.
+
+1. Lift your middle, ring, and pinky fingers just clear of the string, keeping each one over its fret.
+2. Pluck the third string, which sounds the note under your index finger.
+3. Put your middle finger down and pluck again.
+4. Put your ring finger down and pluck again.
+5. Put your pinky down and pluck again.
+
+Each note is a little higher than the one before.
 A clear note means that finger is fine.
 A buzz usually means it needs to press a little harder or move closer to the fret.
 
@@ -157,6 +166,9 @@ Try this with one finger.
 That's about as much pressure as you need.
 It's less than most beginners expect.
 
+Pressing too hard can also push the note slightly out of tune.
+Once the note is clear, press harder and listen: on many guitars the pitch rises a little.
+
 It's very important to pay attention to how tightly you are holding the neck as you are learning.
 If you develop a habit of keeping a death grip on the neck, moving your fingers to other strings and frets becomes more difficult, and your hand tires quickly.
 You want to establish the habit of a relaxed grip, pressing the strings just enough for a clean sound, from the very beginning.
@@ -166,13 +178,16 @@ You want to establish the habit of a relaxed grip, pressing the strings just eno
 Your thumb rests on the back of the neck and gives your fingers something to press against.
 It shouldn't clamp the neck.
 To check, press a note, then ease your thumb slightly off the back of the neck.
-If the note still sounds clearly, your fingers and arm are doing the work, and your grip is relaxed.
+If the note still sounds clearly, your fingers and arm are doing the work, and your thumb isn't clamping.
 
 Keep a small gap between your palm and the back of the neck, where the egg was.
 If your palm is pressed against the neck, your fingers can't arch properly.
 
 Your wrist will bend somewhat, but avoid a sharp bend.
 Let your elbow hang loosely near your side, rather than pulling it in tight or lifting it out to the side.
+
+This is a starting point.
+Your thumb, wrist, and elbow will shift as you move between strings and chords.
 
 ## The Strumming Arm
 
@@ -213,13 +228,15 @@ The thin strings often carry the melody.
 So the thumb tends to play the bass and the fingers the melody.
 This arrangement changes with the music, but it's a good place to start.
 
-Fingerpicking music often labels these fingers p, i, m, and a, from their Spanish names: pulgar for the thumb, then indice, medio, and anular for the index, middle, and ring fingers.
+Fingerpicking music often labels these fingers p, i, m, and a, from their Spanish names: pulgar for the thumb, then índice, medio, and anular for the index, middle, and ring fingers.
 
 ### The Plucking Motion
 
 Pluck with the tip of the finger.
 Curl the finger in toward your palm, moving it from the knuckle where it joins your hand, as if scrunching it up.
-The fingertip catches the string, pulls it slightly up and away from the front of the guitar, and lets it go.
+The fingertip presses lightly into the string, then moves across it toward your palm until the string slips free.
+The finger passes over the next thicker string without touching it.
+If you pull the string away from the front of the guitar instead, it snaps back against the frets.
 
 The thumb moves the other way.
 It pushes down through its string toward the floor, moving from its base near the wrist.
@@ -236,6 +253,10 @@ Both are common.
 
 You can strum without a pick, using your fingers and thumb.
 There are many ways to do it, and it's worth experimenting to find what suits you.
+
+When strumming, down means toward the floor and up means toward the ceiling, as you hold the guitar.
+A down strum crosses the strings from the sixth string, nearest your face, to the first string, nearest the floor.
+An up strum crosses them the other way.
 
 I strum down with the backs of the fingernails of my index, middle, and ring fingers, and up with my thumb.
 Another common way uses the index finger alone, the back of the nail on the way down and the fingertip on the way up.
@@ -281,16 +302,12 @@ If it keeps slipping, hold it just a little more firmly, and no more.
 
 Strumming is where technique matters most for sound, and where video lessons most often say only "watch how I do it".
 
-### Down and Up
-
-When strumming, down means toward the floor and up means toward the ceiling, as you hold the guitar.
-A down strum crosses the strings from the sixth string, nearest your face, to the first string, nearest the floor.
-An up strum crosses them the other way.
+Down and up mean the same as when strumming with your hand: a down strum goes toward the floor, from the sixth string to the first.
 
 ### The Forearm Keeps Time
 
 Your forearm moves your hand down and up across the strings, in time with the music, swinging from the elbow.
-Each down and up usually matches the beat of the song.
+A common pattern puts a down strum on each beat of the song and an up strum halfway between beats.
 
 Many teachers suggest keeping your arm moving down and up steadily, even on beats where you don't strike the strings.
 On those beats, the pick simply passes the strings without touching them.
@@ -304,8 +321,9 @@ This is often called sweeping the pick across the strings.
 Think of pulling a broom across a floor.
 The handle leads and the bristles trail behind.
 The pick does the same.
-The part you hold leads, and the tip trails slightly behind it, so the pick meets the strings at an angle, around 45 degrees, rather than flat against them.
-At that angle it glides off each string instead of catching on it.
+The part you hold leads, and the tip trails slightly behind it, so the pick meets the strings at a slant rather than flat against them.
+At a slant it glides off each string instead of catching on it.
+If it catches or clicks on the strings, let less of the tip reach between them and loosen your grip a little.
 
 So the forearm moves the hand down the strings, and the wrist sweeps the pick across them.
 Teachers differ on how much of the motion should come from each, so experiment with the balance.
@@ -347,7 +365,8 @@ A few habits help you play longer without pain.
 - Shake out your hands and roll your shoulders between pieces.
 - Stop if anything hurts beyond the tender fingertips that come with learning.
 
-Sore fingertips are normal for the first week or two of regular playing.
+Tender fingertips are normal when you start playing, and usually ease within a few weeks of regular practice.
+Stop if you feel sharp pain, tingling, or numbness.
 Pain in the wrist, hand, arm, back, or shoulders is a sign to stop and check how you're holding things.
 
 ## Glossary

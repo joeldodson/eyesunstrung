@@ -36,7 +36,7 @@ The name comes from the Latin for eight, because counting both ends, there are e
 ## Half Steps and Whole Steps
 
 The distance between two notes is measured in steps.
-The smallest step in Western music is the half step, also called a semitone.
+The smallest step between the notes Western music names is the half step, also called a semitone.
 Two half steps make a whole step, also called a whole tone.
 
 On a guitar, a half step is one fret.
@@ -67,13 +67,15 @@ Which name gets used depends on the scale it belongs to, as the section on the m
 
 Sharps and flats are called accidentals.
 A note named with a plain letter, with no sharp or flat, is called a natural.
+Written music also has a natural sign, which cancels a sharp or flat, and it counts as an accidental too.
 
 There's no note between B and C, or between E and F, because they're already only a half step apart.
 You'll sometimes meet names such as E sharp or C flat.
 E sharp is another name for F, and C flat is another name for B.
 They come up in some written music, and you can leave them aside for now.
 
-In print, the sharp sign is the same character as the hash or number sign, and the flat sign is a lowercase b.
+Music has its own sharp and flat signs.
+In plain text, such as chord charts and song sheets, the sharp is usually written with the hash or number sign, and the flat with a lowercase b.
 So a screen reader may read C# as "C number" or "C hash", and Bb as "B b".
 Now that you know what the signs mean, you'll recognize them in chord charts and song sheets.
 
@@ -221,6 +223,17 @@ The open strings, more precisely, are:
 
 The fourth string is D3, not D2, because the number went up at the C between A2 and D3.
 
+You can hear these numbers with [the tuner in unstrung](/unstrung/docs/features/#tuner).
+You don't need to turn any tuning knobs for this.
+
+1. Choose Tuner from the unstrung menu, and press the Start button.
+2. If you're using unstrung in a browser, allow the microphone when asked.
+3. Pluck the open sixth string and let it ring.
+4. Listen for the tuner to say E2, along with how far off the string is.
+5. Pluck the open first string and listen for E4.
+
+The letter is the same, and the number tells you the first string is two octaves higher.
+
 The numbers also show which notes from earlier in this article are the same pitch.
 Fret 5 of the sixth string and the open fifth string are both A2.
 E3 is at fret 12 of the sixth string, fret 7 of the fifth string, and fret 2 of the fourth string.
@@ -230,7 +243,8 @@ So the three E's covered so far are E2 on the open sixth string, E3 in the middl
 
 A scale is a set of notes played in order, from a starting note to the same note an octave higher.
 Most melodies and chords are built from the notes of a scale.
-The starting note is called the root, and it gives the scale its name, so a major scale starting on G is the G major scale.
+The starting note is called the root, or the tonic, and it gives the scale its name, so a major scale starting on G is the G major scale.
+[Introducing Keys](/articles/introducing-keys/) uses tonic for the note that sounds like home in a key.
 
 The major and minor scales use seven of the twelve notes, one for each letter.
 What makes one scale different from another is the pattern of half steps and whole steps between its notes.
@@ -330,10 +344,10 @@ Play one after the other on the same string and listen for the difference.
 
 ## Glossary
 
-- Accidental - a sharp or a flat.
+- Accidental - a sharp, a flat, or a natural sign.
 - Chromatic scale - all twelve notes played in order, a half step apart.
 - Flat - one half step lower, so B flat is a half step lower than B.
-- Half step - the smallest step in Western music, one fret on a guitar, also called a semitone.
+- Half step - the smallest step between the notes Western music names, one fret on a guitar, also called a semitone.
 - Major scale - a seven-note scale with the pattern whole, whole, half, whole, whole, whole, half.
 - Musical alphabet - the seven letters, A to G, used to name notes.
 - Natural - a note named with a plain letter, with no sharp or flat.
@@ -348,5 +362,6 @@ Play one after the other on the same string and listen for the difference.
 - Semitone - another name for a half step.
 - Sharp - one half step higher, so A sharp is a half step higher than A.
 - Standard tuning - the most common guitar tuning, E, A, D, G, B, E from the sixth string to the first.
+- Tonic - another name for the root of a scale, the note that sounds like home in a key.
 - Whole step - two half steps, two frets on a guitar, also called a whole tone.
 - Whole tone - another name for a whole step.

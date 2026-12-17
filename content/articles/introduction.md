@@ -42,8 +42,9 @@ The question then was where to host a web version of unstrung.
 So here I am, rebuilding eyesunstrung with Claude and Eleventy.
 
 The main purpose of eyesunstrung.vip is to host the web-based version of the unstrung app.
-Documentation for the unstrung application will be in [the unstrung documentation](/unstrung/docs/).
-Those docs will be heavily written by Claude.
+Documentation for the unstrung application is in [the unstrung documentation](/unstrung/docs/).
+[What Is unstrung?](/unstrung/docs/what-is-unstrung/) explains why unstrung was built and what you can do with it.
+Those docs are heavily written by Claude.
 They are focused mainly on using unstrung but will occasionally detour into thoughts addressing ideas like accessibility purism versus practical tradeoffs.
 
 ## Articles

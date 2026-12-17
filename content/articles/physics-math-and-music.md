@@ -9,6 +9,8 @@ None of these are questions you have to answer in order to play the guitar. But 
 
 This article assumes you know a little basic physics and a little algebra. It assumes no musical background at all. Every technical term is defined when it first appears, and defined again in the glossary at the end.
 
+You don't need this article to start playing. If you'd rather begin with the instrument, go to [Meet the Acoustic Guitar](/articles/meet-the-acoustic-guitar/), and come back when you want to know why a string sounds the way it does.
+
 ## Before You Start: Notes and Their Names
 
 The physics and mathematics in this article come first, but a handful of musical words appear along the way. This short section introduces them by sound, so none of them arrives unexplained. Part 3 returns to each one and explains why it works the way it does.
@@ -46,7 +48,7 @@ The same names apply between any two notes, not only from doh. Ray up to soh is 
 
 The steps in the scale are not all the same size. Most neighboring notes have a gap between them big enough to fit another note. Two pairs do not: me to fa, and tee to the top doh. Those two small steps are each a **semitone**, also called a half step. The larger steps are two semitones each, called a whole step or whole tone.
 
-On a guitar, moving one fret along a string raises the pitch by exactly one semitone. Twelve semitones make one octave, so fret 12 on any string plays the same note as the open string, an octave higher. Counting in semitones from the bottom doh, the scale's notes sit at these positions:
+On a guitar, moving one fret toward the body raises the pitch by one semitone, and moving one fret toward the headstock lowers it by one. Twelve semitones make one octave, so fret 12 on any string plays the same note as the open string, an octave higher. Counting in semitones from the bottom doh, the scale's notes sit at these positions:
 
 - doh - 0
 - ray - 2
@@ -69,7 +71,7 @@ Sing or play two notes at once and they either blend or grate. Doh and soh toget
 
 Air is made of molecules, and normally they are spread out at a roughly even density. When something vibrates in air, it pushes on the molecules next to it. Those molecules crowd together, then spring apart, pushing on the molecules next to them, which crowd together and spring apart in turn.
 
-The result is a traveling pattern of slightly-higher-than-normal pressure followed by slightly-lower-than-normal pressure, moving outward from the vibrating object. That pattern is a sound wave. Your eardrum is a thin membrane that gets pushed in when the high-pressure part arrives and pulled out when the low-pressure part arrives. Everything you have ever heard is your eardrum being wobbled by air pressure.
+The result is a traveling pattern of slightly-higher-than-normal pressure followed by slightly-lower-than-normal pressure, moving outward from the vibrating object. That pattern is a sound wave. Your eardrum is a thin membrane that gets pushed in when the high-pressure part arrives and pulled out when the low-pressure part arrives. Most of what you hear is your eardrum being wobbled by air pressure. Bone-conduction headphones are the familiar exception: they send vibration through the bones of your head straight to the inner ear.
 
 Two things follow from this that are worth holding onto:
 
@@ -80,7 +82,7 @@ Two things follow from this that are worth holding onto:
 
 A wave is a disturbance that travels through a medium, carrying energy without permanently carrying material along with it. Physicists sort waves into two families based on the direction of the jiggling:
 
-- Transverse wave - the medium moves at right angles to the direction the wave travels. A plucked guitar string is the classic example: the wave runs along the length of the string, while the string itself moves up and down. Ripples on water and light are also transverse.
+- Transverse wave - the medium moves at right angles to the direction the wave travels. A plucked guitar string is the classic example: the wave runs along the length of the string, while the string itself moves up and down.
 - Longitudinal wave - the medium moves back and forth along the same direction the wave travels. Sound in air is longitudinal. A stretched spring that you push sharply at one end shows this well: a compressed region runs down the spring.
 
 A guitar is a machine for converting one into the other. The string vibrates transversely, the bridge transmits that vibration to the top of the guitar body, the top pushes on the air, and the air carries a longitudinal wave to your ear.
@@ -91,7 +93,7 @@ The simplest possible wave is a **sine wave**, a smooth back-and-forth oscillati
 
 #### Frequency, and What You Hear as Pitch
 
-A wave is a repeating pattern. One complete repetition - out to one side, back through the middle, out to the other side, and back to where it started - is called a **cycle**. There are two ways to describe how fast the pattern repeats, and they are two views of the same fact:
+A wave that repeats the same pattern at regular intervals is called a **periodic wave**, and a sine wave is the simplest one. One complete repetition - out to one side, back through the middle, out to the other side, and back to where it started - is called a **cycle**. There are two ways to describe how fast the pattern repeats, and they are two views of the same fact:
 
 - Frequency - how many cycles happen in one second. It is a count. It is measured in **hertz**, abbreviated Hz, and "200 Hz" means "the wave repeats itself 200 times every second."
 - Period - how long one single cycle takes. It is a length of time, usually given in milliseconds for musical sounds. A millisecond is one thousandth of a second.
@@ -117,7 +119,7 @@ A young, healthy human ear responds roughly from 20 Hz up to 20,000 Hz. The top 
 
 #### Amplitude, and What You Hear as Loudness
 
-**Amplitude** is the size of the disturbance - how far the string swings from its rest position, or how much the air pressure deviates from normal. Amplitude is what you perceive as **loudness**.
+**Amplitude** is the size of the disturbance - how far the string swings from its rest position, or how much the air pressure deviates from normal. Amplitude is the main thing you perceive as **loudness**: more amplitude sounds louder, though how loud a sound seems also depends on its frequency.
 
 The relationship is not proportional, and that matters. Doubling the amplitude does not make a sound seem twice as loud. Human hearing responds to ratios rather than to differences, so we measure sound level in **decibels**, a logarithmic scale. Adding 10 decibels multiplies the sound power by ten, and is heard as roughly a doubling of loudness. This is the first appearance of a theme that will dominate the rest of this article: *our ears work in ratios, not in differences.*
 
@@ -157,7 +159,7 @@ So 440 Hz against 442 Hz gives two pulses per second. Against 441 Hz, one pulse 
 
 ### Waveform and Timbre
 
-Play the same note, at the same loudness, on a guitar and on a flute, and you can tell them apart instantly. Frequency is the same, amplitude is the same, and yet the sounds are obviously different. The difference is **timbre** (pronounced TAM-ber), sometimes called tone color.
+Play the same note, at the same loudness, on a guitar and on a flute, and you can tell them apart instantly. The pitch is the same, the loudness is the same, and yet the sounds are obviously different. The difference is **timbre** (pronounced TAM-ber), sometimes called tone color.
 
 Timbre comes from two things. The first is **waveform**: the actual shape of the pressure pattern over one cycle. A pure sine wave sounds hollow and flute-like. A sawtooth wave sounds bright and buzzy. A guitar string produces something much more intricate, and Part 3 explains exactly what that shape is made of.
 
@@ -181,7 +183,7 @@ Which frequencies fit? The requirement is that both ends must be nodes, which me
 3. The string in three sections, at three times the fundamental frequency.
 4. And so on, without limit: four times, five times, six times.
 
-This is the single most consequential fact in this entire article, so it is worth stating plainly. **A string does not vibrate at one frequency. It vibrates at a fundamental frequency and at every whole-number multiple of it, all at the same time.** The set of those frequencies is called the **harmonic series**, and Part 3 is largely about what follows from it.
+This fact matters for everything that follows, so here it is plainly. **A string does not vibrate at one frequency. It can vibrate at a fundamental frequency and at every whole-number multiple of it, and a pluck sets many of them going at the same time.** The set of those frequencies is called the **harmonic series**, and Part 3 is largely about what follows from it.
 
 #### What Sets the Fundamental Frequency
 
@@ -196,7 +198,7 @@ Note that the square root applies only to tension divided by mass per unit lengt
 
 What each of the three factors does:
 
-- Length - shorter string, higher pitch. Halve the length and you exactly double the frequency. This is what a fret does.
+- Length - shorter string, higher pitch. With tension and mass unchanged, halve the length and you double the frequency. This is what a fret does.
 - Tension - tighter string, higher pitch. This is what a tuning peg does. Because the relationship involves a square root, you must *quadruple* the tension to double the frequency, which is why tuning is a fine adjustment rather than a coarse one.
 - Mass per unit length - heavier string, lower pitch. This is why the low strings on a guitar are thick and wound with wire. Without that trick, the bass strings would need to be either absurdly long or so slack they would flop.
 
@@ -236,7 +238,7 @@ Mathematically, this is the difference between two kinds of sequence:
 - Arithmetic sequence - each term is the previous term plus a fixed number. For example 100, 200, 300, 400. You get this by adding.
 - Geometric sequence - each term is the previous term times a fixed number. For example 100, 200, 400, 800. You get this by multiplying.
 
-Musical scales are geometric sequences of frequency, which is why they feel like arithmetic sequences to the listener. Our perception effectively takes the logarithm of the physical quantity. The same thing happens with loudness, as we saw with decibels, and with light, and with our sense of quantity in general. It seems to be a general feature of how animal senses handle large ranges.
+The twelve notes of modern tuning form a geometric sequence of frequency: each semitone multiplies the frequency by the same amount. To the listener, those equal multiplications feel like equal steps, the way an arithmetic sequence would. Our perception effectively takes the logarithm of the physical quantity. The same thing happens with loudness, as we saw with decibels, and with light, and with our sense of quantity in general. It seems to be a general feature of how animal senses handle large ranges.
 
 ### Exponents and Roots
 
@@ -271,7 +273,7 @@ Take a 200 Hz tone and a 300 Hz tone, a ratio of 3 to 2. Start both at the begin
 
 The first time both are back at their starting point together is 10 milliseconds, which is one hundredth of a second. By then the 200 Hz wave has done 2 cycles and the 300 Hz wave has done 3. From that moment the combined wave repeats exactly, so its period is 10 milliseconds and it has a tidy, strongly repeating shape. Its repetition rate is 100 times per second.
 
-There is a shortcut. The combined wave repeats at a rate equal to the **greatest common divisor** of the two frequencies: the largest number that divides evenly into both. The greatest common divisor of 200 and 300 is 100, so the combined wave repeats 100 times per second, and one repetition takes 1 divided by 100 of a second.
+For whole-number frequencies like these, there is a shortcut. The combined wave repeats at a rate equal to the **greatest common divisor** of the two frequencies: the largest number that divides evenly into both. The greatest common divisor of 200 and 300 is 100, so the combined wave repeats 100 times per second, and one repetition takes 1 divided by 100 of a second.
 
 A tempting mistake is to take the **least common multiple** of the two frequencies instead. The least common multiple of 200 and 300 is 600, but that 600 is a frequency, 600 cycles per second, not a length of time. It does mean something, though: 600 Hz is the lowest harmonic the two notes share. It is the third harmonic of the 200 Hz note and the second harmonic of the 300 Hz note. That shared harmonic comes back in Part 3 as one of the explanations for why this interval sounds consonant.
 
@@ -353,7 +355,7 @@ With those names in hand, the rest of this part can explain where they come from
 
 ### The Harmonic Series
 
-Recall from Part 1 that a vibrating string produces a fundamental frequency plus every whole-number multiple of it. Take a low E string on a guitar, vibrating at about 82 Hz. It simultaneously produces:
+Recall from Part 1 that a plucked string produces a fundamental frequency plus many whole-number multiples of it. Take a low E string on a guitar, vibrating at about 82 Hz. Its first eight harmonics are:
 
 1. 82 Hz, the fundamental, also called the first harmonic
 2. 164 Hz, the second harmonic, which is exactly one octave above
@@ -364,7 +366,7 @@ Recall from Part 1 that a vibrating string produces a fundamental frequency plus
 7. 574 Hz, close to two octaves and a minor seventh, but noticeably flat compared to any note in our system
 8. 656 Hz, three octaves above
 
-The components above the fundamental are called **overtones** or **upper harmonics**. Be careful with the counting: the second harmonic is the first overtone, which is a standing trap in this vocabulary.
+The components above the fundamental are called **overtones** or **upper harmonics**. Be careful with the counting: the second harmonic is the first overtone, which is a standing trap in this vocabulary. On an ideal string every overtone is a harmonic; Part 4 explains why a real string's overtones run slightly sharp of them.
 
 Notice what happens as you go up the series. The intervals between consecutive harmonics get smaller: the first step is an octave, the next a fifth, the next a fourth, the next a major third, then a minor third. The series lays out, in order, the intervals that Western music treats as most consonant. Nobody designed this. It falls out of the fact that the allowed modes of a string are whole-number multiples.
 
@@ -374,7 +376,7 @@ Harmonics do three jobs.
 
 #### They Create Timbre
 
-The **Fourier theorem** states that any repeating waveform, however complicated, can be built by adding sine waves whose frequencies are whole-number multiples of the repetition rate. Run that backwards and you get the key insight: the shape of a sound wave is determined by the recipe of harmonic amplitudes.
+The **Fourier theorem** states that any repeating waveform, however complicated, can be built by adding sine waves whose frequencies are whole-number multiples of the repetition rate. Run that backwards and you get the key insight: the shape of a sound wave is determined by the recipe of harmonics: how strong each one is, and how they line up in phase. The strengths matter most to what you hear.
 
 A clarinet is quiet in its even-numbered harmonics and strong in its odd ones, which is why it sounds hollow. A guitar has a rich spread of harmonics with the lower ones strongest. A flute is close to a pure sine wave. Same fundamental, different recipe, completely different instrument.
 
@@ -425,13 +427,15 @@ This is the modern account, grounded in how the ear physically works. Inside the
 
 What happens between those extremes is the interesting part. When two tones differ by more than a few hertz but still fall within the same **critical band** - roughly the resolving width of one region of the cochlea - the beating is too fast to count and is perceived instead as a harsh buzzing quality called **roughness**. Roughness peaks when the separation is around a quarter of a critical band, and fades as the tones move further apart.
 
-Now combine this with harmonics, and consonance falls out as a consequence rather than a rule. Two complex tones each bring along a whole stack of harmonics. If the fundamentals are in a simple ratio, most harmonic pairs either coincide exactly, producing no roughness, or sit comfortably far apart. If the fundamentals are in a complicated ratio, many harmonic pairs land close but not equal, and each of those pairs contributes roughness.
+Now combine this with harmonics, and much of consonance falls out as a consequence rather than a rule. Two complex tones each bring along a whole stack of harmonics. If the fundamentals are in a simple ratio, most harmonic pairs either coincide exactly, producing no roughness, or sit comfortably far apart. If the fundamentals are in a complicated ratio, many harmonic pairs land close but not equal, and each of those pairs contributes roughness.
 
-Two predictions support this account. First, consonance should depend on timbre, and it does: pure sine waves have no harmonics, and intervals between them sound far less clearly consonant or dissonant. Second, instruments with non-harmonic overtones should have a different consonance landscape, and they do - the tuned metallophones of Indonesian gamelan have overtones that are not whole-number multiples, and gamelan tuning systems are correspondingly unlike Western ones.
+Two predictions support this account. First, consonance should depend on timbre, and it does: pure sine waves have no upper harmonics, and intervals between them sound far less clearly consonant or dissonant. Second, instruments with non-harmonic overtones should have a different consonance landscape, and they do - the tuned metallophones of Indonesian gamelan have overtones that are not whole-number multiples, and gamelan tuning systems are correspondingly unlike Western ones.
+
+Roughness is physical, and every listener's ear produces it. Whether a smooth interval sounds more pleasant than a rough one is partly learned. In [a 2016 study of Tsimane' listeners in the Bolivian Amazon](https://www.nature.com/articles/nature18635), people who had heard little Western music disliked rough sounds as much as anyone, but rated consonant and dissonant chords as about equally pleasant.
 
 ### The Octave, and Why It Comes First
 
-The 2-to-1 relationship is so strong that virtually every musical culture on Earth treats notes an octave apart as the same note with a different height. This is called **octave equivalence**, and it is why a man and a woman singing "the same note" are usually an octave apart and nobody thinks anything of it, and why our note names repeat every twelve semitones.
+The 2-to-1 relationship is so strong that most musical traditions treat notes an octave apart as the same note with a different height. This is called **octave equivalence**, and it is why a man and a woman singing "the same note" are usually an octave apart and nobody thinks anything of it, and why our note names repeat every twelve semitones.
 
 Octave equivalence sets the whole problem of tuning. We do not need to invent an unlimited ladder of pitches. We need to divide one octave sensibly, then repeat that division up and down. The only question is how to divide it.
 
@@ -439,7 +443,7 @@ Octave equivalence sets the whole problem of tuning. We do not need to invent an
 
 After the octave, the simplest ratio is 3 to 2, the perfect fifth. The obvious idea, and the one the Pythagoreans pursued, is to generate all your notes by stacking fifths and then folding the results back into a single octave by halving as needed.
 
-Stack twelve fifths and something almost magical happens: you arrive back at a note that is almost exactly seven octaves above where you started. Almost.
+Stack twelve fifths and you arrive back at a note that is almost exactly seven octaves above where you started. Almost.
 
 - Twelve fifths - 3/2 raised to the power of 12, meaning twelve copies of 3/2 multiplied together. That equals 531,441 divided by 4,096, about 129.746.
 - Seven octaves - 2 to the power of 7, which is exactly 128.
@@ -455,13 +459,13 @@ A **temperament** is a scheme for choosing the exact pitches of a scale, and spe
 
 #### Pythagorean Tuning
 
-Build everything from pure 3-to-2 fifths, and dump the entire comma into one interval. The result: eleven beautiful fifths and one unusable one, nicknamed the **wolf fifth** because it howls. Fifths and fourths are flawless; major thirds come out at 81/64, which is 22 cents sharp of the pure 5/4 and noticeably harsh. This was fine for medieval music built on fourths, fifths and octaves, and became a problem as soon as thirds became central.
+Build everything from pure 3-to-2 fifths, and dump the entire comma into one interval. The result: eleven beautiful fifths and one unusable one, nicknamed the **wolf fifth** because it howls. The eleven good fifths, and the fourths that mirror them, are pure; major thirds come out at 81/64, which is 22 cents sharp of the pure 5/4 and noticeably harsh. This was fine for medieval music built on fourths, fifths and octaves, and became a problem as soon as thirds became central.
 
 #### Just Intonation
 
 Choose every note to make simple ratios with the tonic. A major scale comes out as 1/1, 9/8, 5/4, 4/3, 3/2, 5/3, 15/8, 2/1. Chords built on the home note are spectacularly pure - a major triad becomes a clean 4:5:6, with harmonics locking together audibly.
 
-The catch is that the tuning is only correct for one key. The whole steps are not all the same size: 9/8 and 10/9 both appear, differing by about 22 cents. Move to a different key and intervals that were pure become badly out of tune. Singers and fretless string players do use just intonation, adjusting constantly by ear. It cannot be built into frets.
+The catch is that the tuning is only correct for one key. The whole steps are not all the same size: 9/8 and 10/9 both appear, differing by about 22 cents. Move to a different key and intervals that were pure become badly out of tune. Singers and fretless string players do use just intonation, adjusting constantly by ear. Frets can be placed to make one key pure, but fixed frets cannot keep it pure in every key.
 
 #### Meantone and Well Temperaments
 
@@ -489,13 +493,13 @@ Twelve is not arbitrary, and it is not the only possible answer.
 
 Here is the reasoning. We want a division of the octave into some number of equal steps, such that some whole number of those steps closely approximates the pure fifth, 3 to 2. The base-2 logarithm of 1.5 is about 0.58496. So we want a fraction with a small denominator close to 0.58496:
 
-- 3/5 is 0.6 - five-note equal division, off by about 17 cents. Crude but recognizable.
+- 3/5 is 0.6 - five-note equal division, off by about 18 cents. Crude but recognizable.
 - 4/7 is 0.5714 - seven notes, off by 16 cents the other way.
 - 7/12 is 0.58333 - twelve notes, off by less than 2 cents. Excellent.
 - 24/41 is 0.58537 - forty-one notes, off by half a cent. Better, and impractical.
 - 31/53 is 0.584906 - fifty-three notes, nearly perfect fifths and excellent thirds too.
 
-Twelve is the point where accuracy becomes very good while the number of notes stays manageable for hands, frets and keyboards. It also happens to deliver a usable major third as a bonus. Fifty-three-tone equal temperament is mathematically superior and nobody wants to fret it.
+Twelve is the point where accuracy becomes very good while the number of notes stays manageable for hands, frets and keyboards. It also happens to deliver a usable major third as a bonus. Fifty-three-tone equal temperament gets far closer to pure fifths and thirds, and nobody wants to fret it.
 
 Other divisions do get used. Nineteen-tone equal temperament has lovely thirds and has been built into real instruments. Twenty-four-tone, dividing each semitone in two, is used in Arabic music and in some contemporary composition. Musicians working outside twelve notes are usually called microtonal composers.
 
@@ -503,9 +507,9 @@ Other divisions do get used. Nineteen-tone equal temperament has lovely thirds a
 
 The opening section of this part introduced the major and minor scales by their step patterns. With the harmonic series and the consonance explanations in hand, the patterns can now be explained rather than just described.
 
-Why the major scale's pattern? Look at what it contains. Relative to doh, it includes the perfect fifth at 7 semitones, the perfect fourth at 5, and the major third at 4 - the three strongest consonances available after the octave. Those are exactly the intervals sitting lowest in the harmonic series. The major scale is, roughly, the harmonic series folded into one octave and rounded to the nearest note.
+Why the major scale's pattern? Look at what it contains. Relative to doh, it includes the perfect fifth at 7 semitones, the perfect fourth at 5, and the major third at 4 - the three strongest consonances available after the octave. Those are exactly the intervals sitting lowest in the harmonic series. The harmonic series does not produce the whole scale, though. Fold its first nine harmonics into one octave and you get doh, ray, me and soh, plus the out-of-tune minor seventh from the seventh harmonic. Fa, lah and tee do not appear among the early harmonics. The series explains the major triad at the heart of the scale better than it explains the scale as a whole. One way to get the whole scale is to build major triads on doh, fa and soh: doh, me, soh; fa, lah, doh; and soh, tee, ray. Between them, those three chords contain all seven notes of the major scale. That is a construction, not a claim about how the scale arose historically, but it matches how music in a major key works: those are the one, four and five chords described in [Numbering the Chords in Introducing Keys](/articles/introducing-keys/#numbering-the-chords).
 
-The minor scale keeps the fifth and the fourth but swaps the major third for a minor third. Play a major triad and it sits still. Play a minor triad and it leans.
+The minor scale keeps the fifth and the fourth but swaps the major third for a minor third. The two triads sound clearly different, but either can sound settled: in a minor key, the minor triad is home, as [The Raised Seventh in Introducing Keys](/articles/introducing-keys/#the-raised-seventh) shows.
 
 Why does one sound happy and the other sad? Honestly, this is less settled than the rest of this article. Some of it is acoustic: the major third at 5 to 4 is a simpler ratio than the minor third at 6 to 5, and major-triad harmonics align more tightly. Some of it is that the major triad's notes appear as harmonics 4, 5 and 6 of a single fundamental, so a major chord is close to a naturally occurring sound while a minor chord is not. And a large part of it is cultural learning, reinforced by four centuries of composers using minor for laments. The emotional labels are much less universal across cultures than the acoustic facts are.
 
@@ -513,7 +517,7 @@ Why does one sound happy and the other sad? Honestly, this is less settled than 
 
 Seven notes out of twelve is a convention, not a law. Some of the alternatives:
 
-- Major pentatonic - five notes, with step pattern 2, 2, 3, 2, 3. It is the major scale with the two half-step-forming notes removed, so nothing in it can clash. Found independently in Chinese, Celtic, West African and Native American traditions, which suggests something deep is going on.
+- Major pentatonic - five notes, with step pattern 2, 2, 3, 2, 3. It is the major scale with the two half-step-forming notes removed, so no two of its notes are a semitone apart. Found independently in Chinese, Celtic, West African and Native American traditions, which suggests something deep is going on.
 - Minor pentatonic - five notes, 3, 2, 2, 3, 2. The backbone of blues, rock and most guitar soloing, and usually the first scale a guitarist learns.
 - Blues scale - the minor pentatonic with an added flattened fifth, giving 3, 2, 1, 1, 3, 2. That extra note is the sourness in blues phrasing. In practice blues players bend between pitches, so the written scale is an approximation of something more fluid.
 - The modes - the seven scales obtained by starting the major scale's pattern on each of its seven notes. In order they are Ionian (identical to major), Dorian, Phrygian, Lydian, Mixolydian, Aeolian (identical to natural minor) and Locrian. Same notes, different center of gravity, strikingly different moods.
@@ -526,7 +530,7 @@ Seven notes out of twelve is a convention, not a law. Some of the alternatives:
 Beyond the twelve-note world:
 
 - Indian classical music uses ragas, which are richer than scales: a raga specifies ascending and descending note sets, characteristic phrases, ornaments and emphasis. The underlying pitch framework recognizes shrutis, microtonal intervals finer than a semitone.
-- Arabic and Turkish maqam systems use intervals of roughly three quarters of a tone, which simply do not exist on a standard guitar.
+- Arabic and Turkish maqam traditions use intervals between the semitone and the whole tone, such as roughly three quarters of a tone. A standard guitar has no frets for them, though a player can reach them by bending a string or using a slide.
 - Indonesian gamelan uses slendro and pelog, tuning systems that do not correspond to Western intervals and are tuned by ear per ensemble, so two gamelan orchestras are not interchangeable.
 
 The shared lesson is that Western twelve-tone equal temperament is a particular, well-engineered solution to a genuine mathematical problem, not the natural order of things.
@@ -553,24 +557,28 @@ Some consequences:
 
 - The twelfth fret sits at exactly half the scale length, because halving the length doubles the frequency, which is one octave.
 - Fret spacing shrinks geometrically as you go up, which is why the high frets are cramped. It never reaches zero in theory; it just runs out of fingerboard.
-- Old luthiers used the "rule of 18", placing each fret one eighteenth of the remaining length along. The exact figure is 17.817: subtract 0.9439 from 1, which gives 0.0561, then divide 1 by that result. The rule of 18 was a good approximation that goes slightly sharp up the neck.
+- Old luthiers, the makers of stringed instruments, used the "rule of 18", placing each fret one eighteenth of the remaining length along. The exact figure is about 17.817: subtract 0.9439 from 1, which gives 0.0561, then divide 1 by that result. Because 18 is a little larger, each fret lands slightly too close to the one before it, leaving the string slightly too long. The rule of 18 was a good approximation that goes slightly flat up the neck, about twelve and a half cents flat by the twelfth fret.
 
 ### Touching the String: Natural Harmonics
 
-Rest a finger lightly on the string directly above a fret without pressing down, pluck, and lift off. You are forcing a node at that point. Every mode that already has a node there survives; every mode that does not is killed. What you hear is the surviving harmonic.
+Rest a finger lightly on the string directly above a fret without pressing down, pluck, and lift off. You are forcing a node at that point. Every mode that already has a node there survives; every mode that does not is killed. What you hear is the lowest surviving harmonic, which sets the pitch, along with its multiples.
 
 - Twelfth fret, the halfway point - leaves the second harmonic, one octave above the open string.
 - Seventh fret, one third of the way along - leaves the third harmonic, an octave and a fifth above.
 - Fifth fret, one quarter of the way - leaves the fourth harmonic, two octaves above.
 - Fourth fret, roughly one fifth - leaves the fifth harmonic, two octaves and a major third above.
 
+Only the twelfth-fret harmonic sits exactly over its fret; for the others, slide your fingertip a little either way until the note rings clearest.
+
 Two things worth noticing. First, these are audible proof that the harmonic series is physically real and not a theoretical construct - you can isolate individual members of it with a fingertip. Second, the fifth-harmonic point does not sit exactly over the fourth fret, because that fret is placed by equal temperament while the harmonic is placed by pure physics. The gap you can feel there is the 14-cent discrepancy from Part 3, made tangible.
 
 ### Tuning by Beats
 
-The classic harmonic-tuning method: play the fifth-fret harmonic on one string and the seventh-fret harmonic on the next string up. In theory they are the same pitch, so you adjust until the beating stops.
+The classic harmonic-tuning method compares two neighboring strings: the fifth-fret harmonic on the thicker string and the seventh-fret harmonic on the thinner one. The fifth-fret harmonic is the fourth harmonic of the thicker string, and the seventh-fret harmonic is the third harmonic of the thinner one, so they match when the two strings are 4 to 3 apart, a pure perfect fourth. You adjust until the beating stops.
 
-In practice this method drifts slightly sharp across the instrument, and the reason is now predictable. Those harmonics are pure 2-to-1 and 3-to-2 ratios, but the frets are laid out in equal temperament, where the fifth is two cents narrow. Tuning by pure fifths across five strings accumulates roughly ten cents of error, which is audible. This is the Pythagorean comma showing up in a garage.
+This works for each pair of neighboring strings tuned a fourth apart: sixth and fifth, fifth and fourth, fourth and third, and second and first. It does not work for the third and second strings, which are a major third apart. For that pair, press the third string at the fourth fret and compare that note with the open second string.
+
+The method has a built-in error, and the reason is now predictable. Matching the harmonics gives a pure fourth, about 498 cents, but the frets are laid out in equal temperament, where the fourth is 500 cents. Each string tuned this way comes out about 2 cents flat of where the frets expect it, and the error builds up from string to string, to about 6 cents by the third string. Real strings add small errors of their own, so it is worth checking the open strings with a tuner afterwards.
 
 ### Intonation, and Why Real Strings Misbehave
 
@@ -580,9 +588,9 @@ Pressing a string down also stretches it slightly, raising its pitch a little be
 
 ### Why Standard Tuning Has That One Odd Gap
 
-Standard tuning is E, A, D, G, B, E from lowest to highest. The gaps are five semitones, five, five, four, five. Five of the six intervals are perfect fourths; the one between the third and second strings is a major third.
+Standard tuning is E, A, D, G, B, E from lowest to highest. The gaps are five semitones, five, five, four, five. Four of the five intervals are perfect fourths; the one between the third and second strings is a major third.
 
-That irregularity is a deliberate compromise. All fourths would make chord shapes perfectly consistent across the neck, which is what bass guitars do, but it would put commonly needed notes out of reach of one hand. The major third shifts the upper strings so that standard open chords and the most common scale patterns fall under the fingers. The cost is that every shape changes when it crosses that pair of strings, which is the single most annoying fact in guitar fingering and the direct result of a decision about ergonomics rather than acoustics.
+That irregularity is a compromise that settled in over centuries of playing. All fourths would make chord shapes perfectly consistent across the neck, which is what bass guitars do, but it would put commonly needed notes out of reach of one hand. The major third shifts the upper strings so that standard open chords and the most common scale patterns fall under the fingers. The cost is that every shape changes when it crosses that pair of strings, which is the single most annoying fact in guitar fingering and the result of ergonomics rather than acoustics.
 
 ## Part 5: Where to Go Deeper
 
@@ -600,7 +608,7 @@ Threads worth pulling, if any of the above caught your interest:
 
 ### Physics and Wave Terms
 
-- Amplitude - the size of a wave's disturbance, measured from the rest position. Perceived as loudness.
+- Amplitude - the size of a wave's disturbance, measured from the rest position. Perceived mainly as loudness.
 - Antinode - a point of maximum movement in a standing wave.
 - Beats - a slow pulsing in loudness heard when two tones of nearly equal frequency sound together. The number of pulses per second equals the difference between the two frequencies.
 - Constructive interference - the reinforcement that occurs when two waves align peak with peak.
@@ -618,11 +626,12 @@ Threads worth pulling, if any of the above caught your interest:
 - Longitudinal wave - a wave in which the medium moves back and forth along the direction of travel. Sound in air is longitudinal.
 - Millisecond - one thousandth of a second, the usual unit for the period of a musical sound.
 - Node - a point that remains stationary in a standing wave.
-- Overtone - any harmonic above the fundamental. The first overtone is the second harmonic.
+- Overtone - any component of a sound above the fundamental; on an ideal string, a harmonic. The first overtone is the second harmonic.
 - Period - how long one complete cycle takes. Period in milliseconds equals 1,000 divided by the frequency in hertz, so a 200 Hz wave has a period of 5 milliseconds.
+- Periodic wave - a wave that repeats the same pattern at regular intervals. A single pulse traveling along a spring is a wave that is not periodic.
 - Phase - the position of a wave within its cycle at a given instant. Inaudible alone, decisive when waves combine.
 - Resonance - the tendency of a system to vibrate strongly when driven at one of its natural frequencies.
-- Sine wave - the simplest oscillation, containing a single frequency and no harmonics.
+- Sine wave - the simplest oscillation, containing a single frequency and no upper harmonics.
 - Standing wave - a stable vibration pattern formed when waves reflect and reinforce themselves, appearing to stay in place.
 - Superposition - the principle that overlapping waves add together at each instant.
 - Transverse wave - a wave in which the medium moves at right angles to the direction of travel. A vibrating string is transverse.
@@ -633,10 +642,10 @@ Threads worth pulling, if any of the above caught your interest:
 - Arithmetic sequence - a sequence in which each term is the previous term plus a fixed amount.
 - Cent - a logarithmic unit of pitch distance. One octave is 1,200 cents; one equal-tempered semitone is 100 cents.
 - Exponent - the power to which a number is raised. Two to the power of 3 means two multiplied by itself three times.
-- Geometric sequence - a sequence in which each term is the previous term multiplied by a fixed amount. Musical scales are geometric in frequency.
-- Greatest common divisor - the largest number that divides evenly into two given numbers. Applied to two frequencies, it gives the rate at which their combined waveform repeats.
+- Geometric sequence - a sequence in which each term is the previous term multiplied by a fixed amount. The twelve equally spaced notes of modern tuning are geometric in frequency.
+- Greatest common divisor - the largest number that divides evenly into two given numbers. Applied to two whole-number frequencies, it gives the rate at which their combined waveform repeats.
 - Irrational number - a number that cannot be written as a fraction of two whole numbers. The twelfth root of 2 is one.
-- Least common multiple - the smallest number that two given numbers both divide into. Applied to two frequencies, it gives the lowest harmonic the two notes share.
+- Least common multiple - the smallest number that two given numbers both divide into. Applied to two whole-number frequencies, it gives the lowest harmonic the two notes share.
 - Logarithm - the power to which a base must be raised to produce a given number. Logarithms convert multiplication into addition.
 - Modular arithmetic - arithmetic on a repeating cycle, where counting past the end wraps around to the start. Pitch class behaves this way with a cycle of twelve.
 - Ratio - a comparison of two quantities by division, written for example as 3 to 2 or 3:2.
@@ -652,7 +661,7 @@ Threads worth pulling, if any of the above caught your interest:
 - Interval - the distance between two pitches, described either as a ratio or in semitones.
 - Interval quality - whether an interval is major (the larger size), minor (the smaller size), or perfect. Fourths, fifths and octaves are perfect; seconds, thirds, sixths and sevenths are major or minor.
 - Just intonation - a tuning system using pure whole-number frequency ratios, accurate in one key at the expense of others.
-- Key - the choice of which pitch serves as the home note, doh, of a scale.
+- Key - the home note of a piece of music, together with the major or minor scale built on it. In a major key the home note is doh; in a minor key it is lah.
 - Major scale - a seven-note scale with the step pattern whole, whole, half, whole, whole, whole, half.
 - Major third - an interval of four semitones; pure ratio 5 to 4.
 - Minor scale (natural) - a seven-note scale with the step pattern whole, half, whole, whole, half, whole, whole.

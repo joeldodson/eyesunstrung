@@ -166,6 +166,21 @@ Every heading gets an id made from its text:
   - no numbered headings;
   - one sentence per line.
 
+### Technical checks before an article is finished
+
+Added 2026-12-16 from an outside review of the articles, which found exercises that could be followed correctly and still give the wrong result.
+
+- Recalculate each numerical example from its starting values, and round only at the end.
+- Derive every note from its open string and fret, including the octave.
+- Check each chord's notes, its lowest note, the strings it leaves out, and its doubled notes.
+- Compare every anchor finger, guide finger, and finger assignment with the chord descriptions in use.
+- Follow each physical instruction in order, tracking which fingers are still down and what moves next.
+- Where an exercise says to play it back down, check the reverse direction too.
+- Compare claims about unstrung and its control names with the current unstrung documentation and data, such as `../unstrungApp/user-docs/features.md` and the chord library.
+- Keep mathematical facts, idealized models, teaching conventions, history, and impressions distinct, and don't state a model or an impression as a universal fact.
+- Flag details that need a real instrument, such as orientation, clearance, and tuning machine behavior.
+- Recheck the glossary against the revised body text.
+
 ## Replying to Joel
 
 Joel's global Claude Code instructions cover this, and apply in every session. In short:

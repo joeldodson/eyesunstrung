@@ -17,6 +17,7 @@ It doesn't assume you've played a chord before.
 
 A chord is three or more different notes played at the same time.
 Your ear takes them in as one sound with its own character, rather than as separate notes.
+Guitarists also use the name power chord for a sound with only two different notes, common in rock, which this article doesn't cover.
 
 If you read braille, you already know the idea.
 A braille letter is a pattern of up to six dots in a cell, and your finger reads the pattern as a whole, not dot by dot.
@@ -150,7 +151,7 @@ They're usually played as barre chords, also spelled bar chords, where one finge
 Barre chords are a more advanced topic, for another article.
 F major also has a simpler version on four strings, with a barre over only two of them, described after D minor later in this article.
 
-You can hear each of them, and read their fingerings, in [the chord library in unstrung](/unstrung/docs/what-is-unstrung/#the-chord-library).
+You can hear each of them, and read their fingerings, in the chord library in unstrung; see [how to use the chord library in unstrung](/unstrung/docs/features/#chord-library).
 
 ### Reading the Chord Descriptions
 
@@ -172,7 +173,7 @@ Keep each finger arched, so that it touches only its own string.
 
 ### Checking a Chord String by String
 
-Once your fingers are in place, pluck each string on its own, from the sixth to the first.
+Once your fingers are in place, pluck each string on its own, from the thickest string the chord uses to the first.
 
 - A clear note means that string is fine.
 - A buzz usually means the finger needs to press harder or move closer to the fret.
@@ -388,6 +389,17 @@ A minor to C major has two anchors.
 
 Those two chords share the notes C and E, played at the same places, which is why two fingers can stay.
 
+To practice the change:
+
+1. Make A minor, and pluck the fifth string through the first, one at a time, to check each note.
+2. Keep your index and middle fingers where they are.
+3. Move your ring finger from the third string, fret 2, to the fifth string, fret 3.
+4. Pluck the fifth string through the first again, and check that the open third string now rings.
+5. Strum C major, starting on the fifth string.
+6. Move your ring finger back to the third string, fret 2, and strum A minor.
+
+Listen for the lowest note moving from A up to C, and for the open third string adding G to C major.
+
 Other anchors in these chords:
 
 - C major to F major - the index finger stays on the second string, fret 1, and lies flat to cover the first string too.
@@ -426,7 +438,8 @@ The other common fingering:
 - First string - fret 3, ring finger.
 
 The other fingering uses the three stronger fingers and leaves the pinky free.
-It's the one unstrung's chord library lists, and it's often the first one people are shown.
+It's often the first one people are shown.
+unstrung's chord library includes both fingerings.
 
 In the fingering in this article, the ring and middle fingers make a pair with a fixed shape.
 The ring finger is on the thicker string, at fret 3, and the middle finger is on the next thinner string, at fret 2.
@@ -464,7 +477,8 @@ The other common fingering:
 - Third string - fret 2, middle finger.
 - Second string - fret 2, ring finger.
 
-The other fingering is the natural order of the fingers, and it's the one unstrung's chord library lists.
+The other fingering is the natural order of the fingers.
+unstrung's chord library includes both.
 
 The fingering in this article gives the changes with D and E described in the section on guide fingers.
 It also gives an anchor going to A minor, which has the middle finger on the fourth string, fret 2.
@@ -485,7 +499,7 @@ The pair of ring and middle fingers in G, C, F, and D, described in the section 
 ### Chords That Often Go Together
 
 Some groups of these chords come up together often, because they belong to the same key.
-Keys are a subject for another article.
+[Introducing Keys](/articles/introducing-keys/) explains what a key is.
 
 - G major, C major, D major, E minor, and A minor.
 - D major, G major, A major, and E minor.

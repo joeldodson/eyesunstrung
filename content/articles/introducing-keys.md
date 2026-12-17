@@ -25,14 +25,15 @@ A key is a home note and the set of notes that go with it.
 The home note is called the tonic.
 The set of notes is from the scale built on the tonic, major or minor.
 So a song in the key of G major is built around the note G, and it uses the notes of the G major scale.
+Songs often use a few notes from outside the scale too, and they're still in the same key.
 
 A key is named after its tonic and its scale, such as G major or A minor.
 When people give only a letter, as in "this song is in G," they usually mean the major key.
 
 ### Hearing Home
 
-When a melody ends on the tonic, it sounds complete, like it has finished at the right place.
-When a melody ends somewhere other than the tonic, it sounds like there should be more, like it is incomplete.
+When a melody ends on the tonic, it usually sounds complete, like it has finished at the right place.
+When a melody ends somewhere other than the tonic, it often sounds like there should be more, like it is incomplete.
 
 Try it with "Twinkle, Twinkle, Little Star."
 Sing the first verse, and stop on the word "you" in "How I wonder what you are."
@@ -105,9 +106,10 @@ So F major has one flat, B flat.
 
 ### Sharps or Flats
 
-Each major key uses sharps or flats, never both.
+Apart from C major, which has neither, each major key uses sharps or flats, never both.
 The sharps or flats a key uses are called its key signature.
 Printed sheet music writes the key signature at the start of every line, so the player knows which notes to raise or lower throughout.
+A single note outside the key can still be marked with its own sharp, flat, or natural sign, called an accidental.
 unstrung gives the key signature of a song file in [the song summary in unstrung](/unstrung/docs/features/#song-summary).
 
 ### Hearing a Key on One String
@@ -165,6 +167,7 @@ It's also the sixth note of the major scale.
 To go the other way, count up three half steps from the tonic of the minor key, so three above A is C.
 
 Relative keys share their notes, and so they share their chords.
+Minor-key songs often change one of those notes, as [The Raised Seventh](#the-raised-seventh) explains later in this article.
 What differs is which note, and which chord, feels like home.
 
 ### Parallel Keys
@@ -186,7 +189,7 @@ Starting on C in C major, that gives C, E, and G.
 Starting on D, it gives D, F, and A.
 
 Build a chord on each of the seven notes and you get seven chords.
-Each one is major or minor depending on its third, which you can work out by counting half steps from the root.
+Six of them are major or minor depending on their third, which you can work out by counting half steps from the root.
 
 - C, E, G - C to E is four half steps, a major third, so this is C major.
 - D, F, A - D to F is three half steps, a minor third, so this is D minor.
@@ -232,18 +235,22 @@ Another very common one is one-five-six-four, which in C major is C, G, A minor,
 In print, these numbers are usually Roman numerals, such as I, IV, and V.
 Major chords are written in capitals and minor chords in lowercase, so the six chord in a major key is vi.
 A screen reader may read these as letters, or try to say them as words.
-Some musicians write the numbers as ordinary digits instead, a practice called the Nashville number system.
+Some musicians write the numbers as ordinary digits instead.
+The Nashville number system, used by many session players, does this, with its own marks for minor chords and timing.
 
-When you build a progression in unstrung, [the progression editor in unstrung](/unstrung/docs/features/#creating-and-editing-a-progression) lists the chords of its key, each with its number in the key.
+When you build a progression in unstrung, the chord field in [the progression editor in unstrung](/unstrung/docs/features/#creating-and-editing-a-progression) starts empty.
+While it's empty, downArrow lists the chords of the key, each with its number in the key.
+Typing searches the whole chord library instead.
 
 ### Home and Away
 
 The one chord is home, and it's also called the tonic chord.
 The five chord is called the dominant.
 It pulls strongly toward home.
-A change from the five chord to the one chord is the most common way to end a song, or a section of one.
+A change from the five chord to the one chord is a very common way to end a song, or a section of one.
 
-A chord change that ends a song or a section is called a cadence, and five to one is called an authentic cadence.
+A phrase is a stretch of music that hangs together, like a sentence.
+A chord change that ends a phrase, or pauses it, is called a cadence, and five to one is called an authentic cadence.
 unstrung's chord progressions name the cadence they end with, as described in [the section on the progression in unstrung's features](/unstrung/docs/features/#the-progression).
 
 Try it in G major, with chords from Introducing Chords.
@@ -274,6 +281,14 @@ That changes the five chord.
 E minor, which is E, G, and B, becomes E major, which is E, G sharp, and B.
 So songs in A minor often use E major where you might expect E minor, and the change from E major to A minor sounds like a strong ending.
 
+You can hear the difference with chords from Introducing Chords.
+E minor and E major differ by one finger: E major adds your index finger on the third string, fret 1, which raises G to G sharp.
+
+1. Strum A minor.
+2. Strum E minor, then A minor again.
+3. Strum E major, then A minor again.
+4. Listen for which return to A minor sounds more like arriving home.
+
 The natural minor scale with its seventh note raised is called the harmonic minor scale.
 You don't need to play it as a scale yet.
 It's enough to know why a major five chord turns up in so many minor songs.
@@ -282,6 +297,7 @@ It's enough to know why a major five chord turns up in so many minor songs.
 
 A chord sheet or a lesson often names a song's key.
 unstrung's song summary gives the key signature of a song file, which usually points to the key.
+Most song files are marked major whatever the song is, so if the summary says C, the song may be in A minor.
 When nothing names the key, you can usually work it out.
 
 - Listen for the chord that sounds like home, especially the last chord of the song.
@@ -290,7 +306,7 @@ When nothing names the key, you can usually work it out.
 
 For example, a song with G, C, D, and E minor fits G major, and it probably ends on G.
 If the chords fit a major key but the song keeps settling on the six chord, it's probably in the relative minor.
-A song with A minor, D minor, and E major is in A minor, and the E major comes from the raised seventh.
+A song with A minor, D minor, and E major is probably in A minor, and the E major comes from the raised seventh.
 
 Some songs change key partway through, and many use a chord or two from outside their key.
 A key describes most of a song, but not always every chord.
@@ -313,6 +329,10 @@ A capo is a clamp that fits around the neck and presses all six strings just on 
 With a capo at fret 2, every open string sounds two half steps higher, and so does every chord shape.
 So the shapes of G, C, and D, played with a capo at fret 2, sound as A, D, and E.
 
+With a capo on, treat it as the nut.
+Fret 1 of a chord shape is the first fret past the capo, so with the capo at fret 2 it's the guitar's fret 3.
+Some charts count from the nut instead, so check which a chart means.
+
 That lets you play a song in a new key with the chord shapes you already know.
 Chord sheets often give a capo fret, then the shapes to play rather than the chords that sound.
 A song in A major might be written for a capo at fret 2, with G, C, and D shapes.
@@ -327,6 +347,7 @@ It's usually shown as a chart, but the idea fits in words.
 Start at C major, with no sharps or flats.
 Move the tonic up a perfect fifth, seven half steps, and you reach G major, with one sharp.
 G is also the fifth note of the C major scale, so you can find the next key by counting five letters from the tonic, C, D, E, F, G.
+Counting gives you the letter, and the scale you're in tells you whether it's sharp, so from B major the next key is F sharp major, not F.
 
 Keep moving up a fifth, and each key adds one sharp.
 
@@ -394,7 +415,7 @@ You can always work out a key's notes from its scale, as described earlier in th
 ## Glossary
 
 - Authentic cadence - an ending made by changing from the five chord to the one chord.
-- Cadence - a chord change that ends a song or a section of one.
+- Cadence - a chord change that ends or pauses a musical phrase.
 - Capo - a clamp that presses all the strings at one fret, raising every open string and chord shape by the same number of half steps.
 - Circle of fifths - the twelve major keys in order, moving the tonic a perfect fifth at a time, with each step adding one sharp or one flat.
 - Diminished chord - a chord of a root, the note a minor third above it, and the note six half steps above the root.
@@ -402,8 +423,9 @@ You can always work out a key's notes from its scale, as described earlier in th
 - Harmonic minor scale - the natural minor scale with its seventh note raised a half step.
 - Key - a tonic and the scale built on it, whose notes and chords a piece of music uses.
 - Key signature - the sharps or flats a key uses.
-- Nashville number system - writing a key's chords as ordinary digits, from one to seven.
+- Nashville number system - a way of writing a key's chords as ordinary digits, from one to seven, with its own marks for minor chords and timing.
 - Parallel keys - a major key and a minor key with the same tonic, such as A major and A minor.
+- Phrase - a stretch of music that hangs together, like a sentence.
 - Relative keys - a major key and a minor key with the same notes, such as C major and A minor.
 - Subdominant - the four chord of a key.
 - Tonic - the home note of a key, and the root of its scale.
