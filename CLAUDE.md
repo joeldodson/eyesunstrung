@@ -7,6 +7,10 @@ At the start of any session about an article, before reading or writing a draft,
 how to describe things to blind readers, and how to work with Joel on a draft.
 `docs/article-format.md` has the reasoning behind the format rules and what the build checks.
 
+Articles already planned, with their place in the reading order, scope, and the edits to other
+articles that follow when each is published, are in `docs/planned-articles.md`. If the session is
+for one of them, read its section there before drafting.
+
 - Drafts are written in `articlesWorkspace/`, which is gitignored.
 - A finished article is copied to `content/articles/`, and its copy stays in `articlesWorkspace/`.
 - The finished articles in `articlesWorkspace/` show Joel's style. Read

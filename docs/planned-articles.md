@@ -5,6 +5,11 @@ Joel settled their place and scope on 2026-12-16, going through the review one i
 Each is written in its own session, following `docs/article-instructions.md`.
 When one is published, do the follow-up edits listed under it, and remove its section from this file.
 
+Hold the push until all three are written.
+Joel decided on 2026-12-16 that the review corrections, already committed locally, and the three new articles go to the live site together.
+Commit each article locally when Joel says it's finished, and push only when Joel says to.
+Write them in the reading order: tuning, then beat and rhythm, then the first chord progression.
+
 ## Reading order
 
 The articles page, `content/articles/index.md`, will then run:
