@@ -13,12 +13,11 @@ These instructions are what to follow; that file is the reasoning behind them.
 
 ## Workflow in this repository
 
-- Drafts live in `articlesWorkspace/` at the repository root, which is gitignored.
-- When Joel says an article is finished, copy it into `content/articles/` under the same file name.
-- Keep the copy in `articlesWorkspace/` as well. The finished articles there are the reference for Joel's style.
-- When an article is published, it also needs its section on the `/articles/` page, `content/articles/index.md`: an `h2` linking to the article, then Joel's Prompter's Note. Joel writes the note. The order of those sections is the order of the article lists, and the build stops on an article without one. See "Prompter's Notes" later in this file.
+- Write articles directly in `content/articles/`, drafts included. Until 2026-12-23 drafts were kept in a gitignored `articlesWorkspace/` folder and copied over when finished; Joel dropped that as more trouble than it was worth. A draft may reach the live site with any push, and Joel has said that's not a big deal.
+- The articles in `content/articles/` are the reference for Joel's style.
+- When a draft is started, add its section on the `/articles/` page, `content/articles/index.md`, where Joel wants it in the order: an `h2` linking to the article, then a "Prompter's Note:" line for Joel to fill in. Joel writes the note. The order of those sections is the order of the article lists, and the build stops on an article without one. See "Prompter's Notes" later in this file.
 - Write Markdown only. Do not write HTML versions of articles.
-- `npm run build` builds the site and runs the build checks. Run it after copying an article into `content/articles/`, and report any failure.
+- `npm run build` builds the site and runs the build checks. Run it after editing an article, and report any failure.
 - Commit only when Joel says to. Push only when Joel says to: pushing `main` publishes the site.
 
 ## About the site and the people
@@ -128,7 +127,7 @@ Every heading gets an id made from its text:
 - Explain how to work things out instead of giving lists to memorize. Introducing Keys shows how to build the notes of any key from its scale pattern, step by step, and does not list every key's notes and chords. Readers who like to memorize can, and the rest will pick up what they use as they play. Joel's preference, 2026-12-07.
 - Hedge honestly when guitars or practices vary: "usually", "on most guitars", "yours may differ".
 - Admit limits. If a detail is unconfirmed, leave it out or flag it to Joel, and do not assert it. For example, a claim about which way classical guitar tuning knobs turn was removed because it was never confirmed.
-- The best example of the target style is Meet the Acoustic Guitar, `articlesWorkspace/meet-the-acoustic-guitar.md`.
+- The best example of the target style is Meet the Acoustic Guitar, `content/articles/meet-the-acoustic-guitar.md`.
 - Two more references for the voice are the unstrung documents What Is unstrung? and the introduction, published at /unstrung/docs/what-is-unstrung/ and /unstrung/. Their source is in the unstrungApp repository, `user-docs/what-is-unstrung.md` and `user-docs/introduction.md`; with the repositories side by side, that is `../unstrungApp/user-docs/`. Read the files there. A web fetch returns only a summary of a page, not its text.
 
 ## Spelling and punctuation
@@ -197,7 +196,7 @@ The `/articles/` page, `content/articles/index.md`, is Joel's.
 It has an `h2` for each article, linking to it, followed by Joel's Prompter's Note on that article: a short note, like an editor's note, giving context and a brief summary.
 The articles are in the order Joel wants them read, and the eyesunstrung Articles panel and the Articles dropdown list them in the same order.
 To move an article, move its section.
-When an article is published, its section is added by hand, where Joel wants it in the order, in this form:
+When an article is started, its section is added by hand, where Joel wants it in the order, in this form:
 
 ```
 ## [Article title](/articles/file-name/)

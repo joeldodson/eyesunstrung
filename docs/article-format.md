@@ -46,10 +46,10 @@ has the details.
 
 Since 2026-11-19 articles are written with Claude Code in this repository, one session per
 article, and the instructions Claude follows are in `docs/article-instructions.md`. `CLAUDE.md` at
-the repository root tells every session to read them first. Drafts are saved in
-`articlesWorkspace/` at the repository root, which is gitignored, and copied into
-`content/articles/` once Joel has finished them. The copies stay in `articlesWorkspace/` as
-examples of Joel's style.
+the repository root tells every session to read them first. Since 2026-12-23 drafts are written
+directly in `content/articles/`. Until then they were saved in a gitignored `articlesWorkspace/`
+folder and copied over once Joel had finished them; Joel dropped that folder as more trouble than
+it was worth.
 
 Until then they were drafted in a Claude chat project. Until 2026-11-19 this section held the
 instructions pasted into that project; the version of 2026-11-14 is in this file's history. The

@@ -11,10 +11,11 @@ Articles already planned, with their place in the reading order, scope, and the 
 articles that follow when each is published, are in `docs/planned-articles.md`. If the session is
 for one of them, read its section there before drafting.
 
-- Drafts are written in `articlesWorkspace/`, which is gitignored.
-- A finished article is copied to `content/articles/`, and its copy stays in `articlesWorkspace/`.
-- The finished articles in `articlesWorkspace/` show Joel's style. Read
-  `meet-the-acoustic-guitar.md` there before drafting; it is the model for the voice.
+- Articles are written directly in `content/articles/`, drafts included. Since 2026-12-23 there
+  is no separate drafts folder; Joel dropped `articlesWorkspace/` as more trouble than it was worth.
+- A new draft needs its section in `content/articles/index.md` from the start, or the build stops.
+- The articles in `content/articles/` show Joel's style. Read `meet-the-acoustic-guitar.md` there
+  before drafting; it is the model for the voice.
 - Commit and push only when Joel says to. Pushing `main` publishes the site.
 
 # Working in this repository

@@ -225,6 +225,7 @@ The fourth string is D3, not D2, because the number went up at the C between A2 
 
 You can hear these numbers with [the tuner in unstrung](/unstrung/docs/features/#tuner).
 You don't need to turn any tuning knobs for this.
+[Tuning the Guitar](/articles/tuning-the-guitar/#tuning-with-unstrung) describes the tuner in full.
 
 1. Choose Tuner from the unstrung menu, and press the Start button.
 2. If you're using unstrung in a browser, allow the microphone when asked.

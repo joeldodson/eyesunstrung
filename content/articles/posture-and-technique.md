@@ -308,6 +308,7 @@ Down and up mean the same as when strumming with your hand: a down strum goes to
 
 Your forearm moves your hand down and up across the strings, in time with the music, swinging from the elbow.
 A common pattern puts a down strum on each beat of the song and an up strum halfway between beats.
+Counting the beats, and strumming down and up in time with them, is described in [Beat and Rhythm](/articles/beat-and-rhythm/).
 
 Many teachers suggest keeping your arm moving down and up steadily, even on beats where you don't strike the strings.
 On those beats, the pick simply passes the strings without touching them.

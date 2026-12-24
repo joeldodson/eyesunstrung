@@ -131,7 +131,7 @@ Each one has a small metal post that a string winds around, and a knob that stic
 The knob is often referred to as the key.
 
 Turning a knob tightens or loosens its string, and that changes the pitch.
-Tuning deserves its own explanation, so leave the knobs alone for now.
+Tuning deserves its own explanation, which is in [Tuning the Guitar](/articles/tuning-the-guitar/), so leave the knobs alone for now.
 
 The string ends often stick out past the posts.
 Cut wire can be sharp, so go slowly around that area.

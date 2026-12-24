@@ -358,6 +358,7 @@ Start with one note to each click, at a tempo where you never have to pause to f
 When that's easy, raise the tempo a little.
 Another step is to halve the tempo and play two even notes to each click.
 The speed is the same, and you learn to place a note halfway between clicks.
+Dividing a beat into equal parts like this is called subdivision, described in [the section on counting between the beats in Beat and Rhythm](/articles/beat-and-rhythm/#counting-between-the-beats).
 unstrung has [a metronome](/unstrung/docs/features/#metronome) that goes as slow as 15 beats per minute.
 
 Play up and back down without stopping at the top.
