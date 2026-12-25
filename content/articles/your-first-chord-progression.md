@@ -130,6 +130,8 @@ It can count for the first stage, and play the progression with you for the seco
 The metronome clicks on every beat, and the first click of each measure is higher.
 Strum on the high click, and change chord during the three low ones.
 
+When you finish, press Stop.
+
 ### Building the Progression
 
 These steps make a progression of two measures, A minor then C major, that plays over and over.
@@ -151,13 +153,22 @@ Your screen reader may read Am as the word "am", as Introducing Chords mentions.
 A progression made this way starts with Loop checked, so it plays until you stop it.
 Speak the next measure is checked too, so unstrung says each chord's name one beat before its measure starts.
 
-Press Play, or spaceBar, to start, and play along on the beats.
+Press Play to start, and play along on the beats.
 unstrung counts in for one measure before the first chord.
 
-- s and f make it 5 beats per minute slower or faster.
-- spaceBar pauses it.
+While focus is in the progression and your screen reader is in focus mode, these keys work too:
 
-For the third stage, change Strumming pattern under Playback Settings to All Down-Up, a down strum on each beat and an up strum on each "and".
+- spaceBar starts and pauses it.
+- s and f make it 5 beats per minute slower or faster.
+
+For the third stage, change the progression's strumming pattern:
+
+1. Press Edit Progression.
+2. Set Strumming pattern to All Down-Up, a down strum on each beat and an up strum on each "and".
+3. Press Apply Changes, which also stops the progression if it's playing.
+4. Press Play to start again.
+
+Playback Settings has a Strumming pattern list too, but a change made there isn't saved with the progression.
 
 To keep the progression, press Save Progression and give it a name.
 [The chord progressions section of the unstrung features document](/unstrung/docs/features/#chord-progressions) describes everything else a progression can do.

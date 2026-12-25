@@ -264,11 +264,12 @@ The dotted half note is common in music with three beats to a measure, where it 
 The Strumming Patterns item in unstrung plays a pattern on chords, with the metronome on every beat, so you hear the strums against a steady count.
 You can make patterns of your own to hear long notes.
 
-1. Choose Strumming Patterns from the unstrung menu.
-2. Press the New Pattern button.
-3. Name the pattern Whole Notes, set the time signature to 4/4, and type D - - - in the strokes field.
-4. Press Play, and listen to one strum ringing through each measure while the metronome clicks all four beats.
-5. Press Save Pattern to keep it, or close the dialog.
+1. If the unstrung metronome is still playing, press its Stop button, because a pattern plays with clicks of its own.
+2. Choose Strumming Patterns from the unstrung menu.
+3. Press the New Pattern button.
+4. Name the pattern Whole Notes, set the time signature to 4/4, and type D - - - in the strokes field.
+5. Press Play, and listen to one strum ringing through each measure while the metronome clicks all four beats.
+6. Press Save Pattern to keep it, or close the dialog.
 
 D - - - is one strum on beat one and a miss on the other three.
 The line after the strokes field reads it back as "1 down, 2 miss, 3 miss, 4 miss".
@@ -417,13 +418,14 @@ The strong first beat gets a single down strum, and the two lighter beats are fi
 
 The same steps work for any pattern.
 
-1. Choose Strumming Patterns from the unstrung menu, and choose the pattern from the Pattern list.
-2. Read the line after the list, which says the pattern's strokes in words, counted.
-3. Press Play, and listen to the pattern on chords, with the metronome on every beat.
-4. Count the pattern out loud along with it, saying the counts as the line does.
-5. Start the metronome with that pattern, at a slow tempo, and strum it on muted strings.
-6. Keep your arm moving down and up the whole time, and miss the strings where the pattern has a dash.
-7. When it's even for a minute or two, raise the tempo by 5 beats per minute.
+1. If the unstrung metronome is still playing, press its Stop button.
+2. Choose Strumming Patterns from the unstrung menu, and choose the pattern from the Pattern list.
+3. Read the line after the list, which says the pattern's strokes in words, counted.
+4. Press Play, and listen to the pattern on chords, with the metronome on every beat.
+5. Count the pattern out loud along with it, saying the counts as the line does.
+6. Start the metronome with that pattern, at a slow tempo, and strum it on muted strings.
+7. Keep your arm moving down and up the whole time, and miss the strings where the pattern has a dash.
+8. When it's even for a minute or two, raise the tempo by 5 beats per minute.
 
 The metronome clicks only where the pattern strikes the strings, so you can hear whether your strums and its clicks line up.
 
