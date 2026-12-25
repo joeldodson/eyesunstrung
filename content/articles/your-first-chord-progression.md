@@ -118,6 +118,7 @@ It adds G to the chord, and it goes quiet if the middle finger or index finger l
 ## Practicing With unstrung
 
 [unstrung](/unstrung/docs/what-is-unstrung/) is a free practice app, with features built for blind guitar players, including a metronome and a player for chord progressions.
+You can use [the unstrung web app (opens in new tab)](/unstrung/app/) in a browser, with nothing to install.
 It can count for the first stage, and play the progression with you for the second and third.
 
 ### A Metronome for the First Stage

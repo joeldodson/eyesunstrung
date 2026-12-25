@@ -312,6 +312,7 @@ Before turning far, check that you're on the right knob, as described in [the se
 Stop turning when the feedback tone stops pulsing, or when the chime plays.
 Then take your hand off the knob, pluck the string again, and wait for the spoken reading.
 If it says in tune, move on to the next string.
+The chime and the tone are a little stricter than the words, so it can say in tune while the tone still pulses and no chime has played, and that's close enough.
 If it says a few cents off, make a very small turn and check again.
 
 If you go past the note, don't chase it back and forth.

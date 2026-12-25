@@ -440,6 +440,8 @@ The other common fingering:
 The other fingering uses the three stronger fingers and leaves the pinky free.
 It's often the first one people are shown.
 unstrung's chord library includes both fingerings.
+It lists the other one first, as voicing option 1, and the one in this article as voicing option 2.
+Chords Used, the list of chords in a progression in unstrung, shows option 1, and the two sound the same.
 
 In the fingering in this article, the ring and middle fingers make a pair with a fixed shape.
 The ring finger is on the thicker string, at fret 3, and the middle finger is on the next thinner string, at fret 2.
@@ -479,6 +481,8 @@ The other common fingering:
 
 The other fingering is the natural order of the fingers.
 unstrung's chord library includes both.
+It lists the other one first, as voicing option 1, and the one in this article as voicing option 2.
+Chords Used, the list of chords in a progression in unstrung, shows option 1, and the two sound the same.
 
 The fingering in this article gives the changes with D and E described in the section on guide fingers.
 It also gives an anchor going to A minor, which has the middle finger on the fourth string, fret 2.
