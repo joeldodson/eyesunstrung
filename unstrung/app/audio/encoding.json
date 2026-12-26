@@ -1,0 +1,17 @@
+{
+  "samples": "96k",
+  "speech": "32k",
+  "options": [
+    "-ac",
+    "1",
+    "-c:a",
+    "libopus",
+    "-vbr",
+    "on",
+    "-application",
+    "audio",
+    "-map_metadata",
+    "-1"
+  ],
+  "encoder": "ffmpeg version 6.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2023 the FFmpeg developers"
+}
