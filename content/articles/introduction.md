@@ -1,6 +1,6 @@
 ---
 title: "Introduction to eyesunstrung"
-description: "Explains what eyesunstrung is."
+description: "What eyesunstrung is, how it came about, and how to use its articles."
 ---
 
 This might be the only article written by me, Joel, the prompter of this project.
@@ -43,17 +43,41 @@ So here I am, rebuilding eyesunstrung with Claude and Eleventy.
 
 The main purpose of eyesunstrung.vip is to host the web-based version of the unstrung app.
 [What Is unstrung?](/unstrung/docs/what-is-unstrung/) explains why unstrung was built and what you can do with it.
+More details can be found in [the unstrung documentation](/unstrung/docs/).
 
-Documentation for the unstrung application is in [the unstrung documentation](/unstrung/docs/).
-Those docs are heavily written by Claude.
-They are focused mainly on using unstrung but will occasionally detour into thoughts addressing ideas like accessibility purism versus practical tradeoffs.
+## Articles on eyesunstrung
 
-## Articles
+My initial thought for articles was to address topics regarding music I find interesting.
+For example, why do we, humans, find some sounds pleasing and others not?
+Why do sounds played in a sequence or together impact us differently?
+What's up with the 12 notes and 7 letters?
+I wrote (prompted Claude) the [Physics, Math, and Music](/articles/physics-math-and-music/) article with these questions in mind.
+I'm glad to have that article and refer back to it often.
+I realized, though, that was a path of distraction.
+If I want to play guitar, and help other blind people learn, articles like that are not the answer.
 
-eyesunstrung will still have articles addressing questions I find interesting regarding music and playing guitar.
-And some articles will be specifically directed toward a blind audience that cannot watch a YouTube video for how to hold the guitar, or see proper posture.
-Those can be found in the [articles section](/articles/).
-Hopefully people will find some value there.
-They will almost certainly be the output of an iterative Claude (or some LLM) session; anyone can do that.
-These articles though will be from the perspective of a blind person.
-Hopefully descriptions will be better.
+Articles then became more about learning basics and encouraging practice.
+I've tried to include a good amount of detail without going too deep.
+They describe things by feel and sound, for people who can't watch how it's done.
+And the order of the articles is intended to support a good learning path.
+
+Think of the articles as supplementary though.
+There are a lot of great online learning resources.
+It seems like every YouTube video teaching a song or technique also points to an online course.
+That's not a bad thing.
+In fact, if you like a person's videos, I'd suggest trying their online course(s).
+
+Be careful though; there is a lot of garbage out there.
+Don't jump at the first online course you find.
+Spend some time on the teacher's website.
+How accessible is it?
+Do they provide any free introductory material?
+If so, try it and pay close attention to how accessible it is.
+It's very unlikely their free material will suck but the paid-for content will be accessible.
+
+Anyway, we were discussing articles on eyesunstrung ...
+Try reading the articles.
+If you have questions, try finding a YouTube video addressing similar content.
+Vice versa, if you have found a good YouTube teacher but there are some confusing areas assuming you can see the screen, maybe one of the articles will help clarify what they are showing.
+It's generally a good idea to learn from multiple sources.
+Hopefully you will find value in these articles on your guitar journey.

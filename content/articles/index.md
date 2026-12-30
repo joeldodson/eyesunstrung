@@ -23,6 +23,7 @@ It's unlikely you'll fully understand, especially the later articles, without fo
 Prompter's Note: This article is not LLM-written.
 It is intended to explain a bit of the motivation behind eyesunstrung.
 It also gets briefly into some techie details of the unstrung application and sets expectations for these articles.
+Please do at least skim it; you might find it holds answers to future questions you have.
 
 ## [Physics, Math, and Music](/articles/physics-math-and-music/)
 
@@ -90,6 +91,15 @@ This article starts by explaining what a chord progression is and introduces a v
 It explains in more detail how to switch between A minor and C major, then works up to playing the change in time in three stages, starting with one strum to a measure and ending with strumming down and up.
 It also explains how to check the change by listening for the lowest note of each chord, A then C.
 Tools in unstrung are introduced to help practice and move beyond the basics.
+
+## [Picking - Styles and Patterns](/articles/picking-styles-and-patterns/)
+
+Prompter's Note: Eventually, you might want to make that guitar cry and sing.
+Picking is a first step toward that goal.
+This article introduces picking using your thumb and fingers as well as a pick.
+It also explains Travis picking, and which styles tend to go with folk, blues, rock, and jazz.
+Start slow with the basic exercises, and be patient with yourself.
+It's way more likely you will try and move on too soon than spend enough time on the basics.
 
 ## [Introducing Keys](/articles/introducing-keys/)
 
